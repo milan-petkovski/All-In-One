@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "笔记"
   },
-  "whatsNewDesc": {
-    "message": "查看最新的界面改进，使 All In One 变得更快、更优雅："
-  },
   "toastPermissionDenied": {
     "message": "未授予许可"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "此期间无数据"
-  },
-  "whatsNewFeature3": {
-    "message": "网站图标支持：跟踪器列表中的网站图标。"
   },
   "swLiveTitlePrefix": {
     "message": "实时 #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "没有要导入的有效跟踪器数据。"
-  },
-  "whatsNewFeature1": {
-    "message": "平滑过渡：工具之间平滑的幻灯片动画。"
   },
   "systemPageDesc": {
     "message": "已禁用"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "文本已复制到剪贴板！"
   },
-  "whatsNewFeature2": {
-    "message": "Premium Toasts：重要操作的现代通知系统。"
-  },
   "fontNotCopied": {
     "message": "失败"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "无历史"
-  },
-  "whatsNewTitle": {
-    "message": "1.6 版本的新增功能"
   },
   "techNotFound": {
     "message": "未发现"
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "隐私"
-  },
-  "whatsNewFeature4": {
-    "message": "切换反馈：更改设置时的短脉冲动画和确认。"
   },
   "trackerThatDay": {
     "message": "那天"

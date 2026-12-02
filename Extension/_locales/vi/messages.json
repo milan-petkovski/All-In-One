@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Ghi chú thông minh"
   },
-  "whatsNewDesc": {
-    "message": "Hãy xem những cải tiến giao diện mới nhất giúp All In One thậm chí còn nhanh hơn và thanh lịch hơn:"
-  },
   "toastPermissionDenied": {
     "message": "Quyền không được cấp"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Không có dữ liệu cho giai đoạn này"
-  },
-  "whatsNewFeature3": {
-    "message": "Hỗ trợ Favicon: Favicon trang web trong danh sách theo dõi."
   },
   "swLiveTitlePrefix": {
     "message": "Trực tiếp #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Không có dữ liệu theo dõi hợp lệ để nhập."
-  },
-  "whatsNewFeature1": {
-    "message": "Chuyển tiếp mượt mà: Hoạt ảnh trượt mượt mà giữa các công cụ."
   },
   "systemPageDesc": {
     "message": "Các công cụ sửa đổi đã bị vô hiệu hóa"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Đã sao chép văn bản vào clipboard!"
   },
-  "whatsNewFeature2": {
-    "message": "Premium Toasts: Hệ thống thông báo hiện đại cho các hành động quan trọng."
-  },
   "fontNotCopied": {
     "message": "Không thể sao chép"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Không có lịch sử trực tiếp"
-  },
-  "whatsNewTitle": {
-    "message": "Có gì mới trong phiên bản 1.6"
   },
   "techNotFound": {
     "message": "Không tìm thấy gì."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Chính sách bảo mật"
-  },
-  "whatsNewFeature4": {
-    "message": "Chuyển đổi phản hồi: Hoạt ảnh và xác nhận xung ngắn khi thay đổi cài đặt."
   },
   "trackerThatDay": {
     "message": "Hôm đó"

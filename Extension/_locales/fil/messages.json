@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Mga Smart na Tala"
   },
-  "whatsNewDesc": {
-    "message": "Tingnan ang pinakabagong mga pagpapahusay sa interface na ginagawang mas mabilis at mas eleganteng ang All In One:"
-  },
   "toastPermissionDenied": {
     "message": "Hindi ibinigay ang pahintulot"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Walang data para sa panahong ito"
-  },
-  "whatsNewFeature3": {
-    "message": "Suporta sa Favicon: Mga favicon ng site sa listahan ng tracker."
   },
   "swLiveTitlePrefix": {
     "message": "Live #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Walang valid na tracker data na ii-import."
-  },
-  "whatsNewFeature1": {
-    "message": "Smooth Transitions: Smooth slide animation sa pagitan ng mga tool."
   },
   "systemPageDesc": {
     "message": "Naka-disable ang mga modification tool"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Nakopya ang teksto sa clipboard!"
   },
-  "whatsNewFeature2": {
-    "message": "Mga Premium na Toast: Modernong sistema ng notification para sa mahahalagang aksyon."
-  },
   "fontNotCopied": {
     "message": "Hindi nakopya"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Walang live history"
-  },
-  "whatsNewTitle": {
-    "message": "Ano ang Bago sa Bersyon 1.6"
   },
   "techNotFound": {
     "message": "Hindi natagpuan."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Patakaran sa Privacy"
-  },
-  "whatsNewFeature4": {
-    "message": "I-toggle ang Feedback: Maikling pulse animation at kumpirmasyon kapag nagbabago ng mga setting."
   },
   "trackerThatDay": {
     "message": "Araw na iyon"

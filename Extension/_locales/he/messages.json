@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "פתקים חכמים"
   },
-  "whatsNewDesc": {
-    "message": "בדוק את שיפורי הממשק האחרונים שהופכים את All In One למהיר ואלגנטי אפילו יותר:"
-  },
   "toastPermissionDenied": {
     "message": "לא ניתן רשות"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "אין נתונים לתקופה זו"
-  },
-  "whatsNewFeature3": {
-    "message": "תמיכה ב-favicon: סמלי אתרים ברשימת הגששים."
   },
   "swLiveTitlePrefix": {
     "message": "לייב #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "אין נתוני מעקב חוקיים לייבוא."
-  },
-  "whatsNewFeature1": {
-    "message": "מעברים חלקים: אנימציות שקופיות חלקות בין כלים."
   },
   "systemPageDesc": {
     "message": "כלי שינוי מושבתים"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "הטקסט הועתק ללוח!"
   },
-  "whatsNewFeature2": {
-    "message": "פרימיום טוסט: מערכת הודעות מודרנית לפעולות חשובות."
-  },
   "fontNotCopied": {
     "message": "לא הועתק"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "אין היסטוריית שידורים"
-  },
-  "whatsNewTitle": {
-    "message": "מה חדש בגרסה 1.6"
   },
   "techNotFound": {
     "message": "לא נמצא."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "מדיניות פרטיות"
-  },
-  "whatsNewFeature4": {
-    "message": "החלף משוב: אנימציות דופק קצרות ואישורים בעת שינוי הגדרות."
   },
   "trackerThatDay": {
     "message": "באותו היום"

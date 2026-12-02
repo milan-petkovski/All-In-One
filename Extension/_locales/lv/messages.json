@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Viedās piezīmes"
   },
-  "whatsNewDesc": {
-    "message": "Apskatiet jaunākos interfeisa uzlabojumus, kas padara All In One vēl ātrāku un elegantāku:"
-  },
   "toastPermissionDenied": {
     "message": "Atļauja nav piešķirta"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Nav datu par šo periodu"
-  },
-  "whatsNewFeature3": {
-    "message": "Favicon atbalsts: vietņu favicons izsekotāju sarakstā."
   },
   "swLiveTitlePrefix": {
     "message": "Tiešraide #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Nav derīgu izsekotāja datu, ko importēt."
-  },
-  "whatsNewFeature1": {
-    "message": "Gludas pārejas: vienmērīgas slaidu animācijas starp rīkiem."
   },
   "systemPageDesc": {
     "message": "Modifikācijas rīki ir atspējoti"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Teksts ir kopēts starpliktuvē!"
   },
-  "whatsNewFeature2": {
-    "message": "Premium Toasts: Mūsdienīga paziņojumu sistēma svarīgām darbībām."
-  },
   "fontNotCopied": {
     "message": "Netika nokopēts"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Nav tiešraižu vēstures"
-  },
-  "whatsNewTitle": {
-    "message": "Kas jauns versijā 1.6"
   },
   "techNotFound": {
     "message": "Nekas netika atrasts."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Konfidencialitātes politika"
-  },
-  "whatsNewFeature4": {
-    "message": "Pārslēgt atsauksmes: īsas impulsa animācijas un apstiprinājumi, mainot iestatījumus."
   },
   "trackerThatDay": {
     "message": "Tā diena"

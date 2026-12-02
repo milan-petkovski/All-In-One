@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Jegyzetek"
   },
-  "whatsNewDesc": {
-    "message": "Tekintse meg a legújabb kezelőfelület-fejlesztéseket, amelyek még gyorsabbá és elegánsabbá teszik az All In One-t:"
-  },
   "toastPermissionDenied": {
     "message": "Az engedély nem adott"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Nincs adat erre az időszakra"
-  },
-  "whatsNewFeature3": {
-    "message": "Favicon támogatás: Webhely faviconok a tracker listában."
   },
   "swLiveTitlePrefix": {
     "message": "Élő #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Nincs érvényes nyomkövető adat, amelyet importálni lehetne."
-  },
-  "whatsNewFeature1": {
-    "message": "Sima átmenetek: Sima diaanimációk az eszközök között."
   },
   "systemPageDesc": {
     "message": "A módosító eszközök le vannak tiltva"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "A szöveg a vágólapra másolva!"
   },
-  "whatsNewFeature2": {
-    "message": "Prémium Toast: Modern értesítési rendszer a fontos műveletekről."
-  },
   "fontNotCopied": {
     "message": "Nincs másolva"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Nincs élő előzmény"
-  },
-  "whatsNewTitle": {
-    "message": "Az 1.6-os verzió újdonságai"
   },
   "techNotFound": {
     "message": "Nem található."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Adatvédelmi irányelvek"
-  },
-  "whatsNewFeature4": {
-    "message": "Visszajelzés váltása: Rövid impulzusanimációk és megerősítések a beállítások megváltoztatásakor."
   },
   "trackerThatDay": {
     "message": "Aznap"

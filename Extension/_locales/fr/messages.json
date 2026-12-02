@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Notes"
   },
-  "whatsNewDesc": {
-    "message": "Découvrez les dernières améliorations de l'interface qui rendent All In One encore plus rapide et plus élégant :"
-  },
   "toastPermissionDenied": {
     "message": "Autorisation non accordée"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Aucune donnée pour cette période"
-  },
-  "whatsNewFeature3": {
-    "message": "Prise en charge des favicon : favicons du site dans la liste des trackers."
   },
   "swLiveTitlePrefix": {
     "message": "Direct #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Aucune donnée de suivi valide à importer."
-  },
-  "whatsNewFeature1": {
-    "message": "Transitions fluides : animations de diapositives fluides entre les outils."
   },
   "systemPageDesc": {
     "message": "Outils désactivés"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Texte copié dans le presse-papier !"
   },
-  "whatsNewFeature2": {
-    "message": "Toasts Premium : système de notification moderne pour les actions importantes."
-  },
   "fontNotCopied": {
     "message": "Non copié"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Aucun historique"
-  },
-  "whatsNewTitle": {
-    "message": "Quoi de neuf dans la version 1.6"
   },
   "techNotFound": {
     "message": "Non trouvé."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Confidentialité"
-  },
-  "whatsNewFeature4": {
-    "message": "Basculer les commentaires : courtes animations d'impulsions et confirmations lors de la modification des paramètres."
   },
   "trackerThatDay": {
     "message": "Ce jour"

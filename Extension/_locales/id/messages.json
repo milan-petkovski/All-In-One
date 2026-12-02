@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Catatan Cerdas"
   },
-  "whatsNewDesc": {
-    "message": "Lihat peningkatan antarmuka terbaru yang menjadikan All In One lebih cepat dan elegan:"
-  },
   "toastPermissionDenied": {
     "message": "Izin tidak diberikan"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Tidak ada data untuk periode ini"
-  },
-  "whatsNewFeature3": {
-    "message": "Dukungan Favicon: Situs favicon di daftar pelacak."
   },
   "swLiveTitlePrefix": {
     "message": "Langsung #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Tidak ada data pelacak yang valid untuk diimpor."
-  },
-  "whatsNewFeature1": {
-    "message": "Transisi Halus: Animasi slide yang halus antar alat."
   },
   "systemPageDesc": {
     "message": "Alat modifikasi dinonaktifkan"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Teks disalin ke papan klip!"
   },
-  "whatsNewFeature2": {
-    "message": "Premium Toasts: Sistem notifikasi modern untuk tindakan penting."
-  },
   "fontNotCopied": {
     "message": "Tidak disalin"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Tidak ada riwayat langsung"
-  },
-  "whatsNewTitle": {
-    "message": "Yang Baru di Versi 1.6"
   },
   "techNotFound": {
     "message": "Tidak ditemukan."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Kebijakan Privasi"
-  },
-  "whatsNewFeature4": {
-    "message": "Toggle Feedback: Animasi pulsa pendek dan konfirmasi saat mengubah pengaturan."
   },
   "trackerThatDay": {
     "message": "Hari itu"

@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Poznámky"
   },
-  "whatsNewDesc": {
-    "message": "Podívejte se na nejnovější vylepšení rozhraní, díky kterým je All In One ještě rychlejší a elegantnější:"
-  },
   "toastPermissionDenied": {
     "message": "Povolení nebylo uděleno"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Žádná data pro toto období"
-  },
-  "whatsNewFeature3": {
-    "message": "Podpora favicon: Favicon stránek v seznamu trackerů."
   },
   "swLiveTitlePrefix": {
     "message": "Živě #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Žádná platná data sledovače k ​​importu."
-  },
-  "whatsNewFeature1": {
-    "message": "Plynulé přechody: Plynulé animace snímků mezi nástroji."
   },
   "systemPageDesc": {
     "message": "Nástroje pro úpravy jsou zakázány"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Text zkopírován do schránky!"
   },
-  "whatsNewFeature2": {
-    "message": "Premium Toasts: Moderní systém upozornění na důležité akce."
-  },
   "fontNotCopied": {
     "message": "Nezkopírováno"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Žádná živá historie"
-  },
-  "whatsNewTitle": {
-    "message": "Co je nového ve verzi 1.6"
   },
   "techNotFound": {
     "message": "Nenalezeno."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Zásady ochrany osobních údajů"
-  },
-  "whatsNewFeature4": {
-    "message": "Toggle Feedback: Krátké pulzní animace a potvrzení při změně nastavení."
   },
   "trackerThatDay": {
     "message": "Ten den"

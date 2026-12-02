@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Pametni zapiski"
   },
-  "whatsNewDesc": {
-    "message": "Oglejte si najnovejše izboljšave vmesnika, zaradi katerih je All In One še hitrejši in elegantnejši:"
-  },
   "toastPermissionDenied": {
     "message": "Dovoljenje ni izdano"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Ni podatkov za to obdobje"
-  },
-  "whatsNewFeature3": {
-    "message": "Podpora za priljubljene ikone: priljubljene ikone spletnih mest na seznamu sledilcev."
   },
   "swLiveTitlePrefix": {
     "message": "V živo #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Ni veljavnih podatkov sledilnika za uvoz."
-  },
-  "whatsNewFeature1": {
-    "message": "Gladki prehodi: gladke animacije diapozitivov med orodji."
   },
   "systemPageDesc": {
     "message": "Orodja za spreminjanje so onemogočena"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Besedilo kopirano v odložišče!"
   },
-  "whatsNewFeature2": {
-    "message": "Premium Toasts: Sodoben sistem obveščanja o pomembnih dejanjih."
-  },
   "fontNotCopied": {
     "message": "Ni kopirano"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Ni zgodovine v živo"
-  },
-  "whatsNewTitle": {
-    "message": "Kaj je novega v različici 1.6"
   },
   "techNotFound": {
     "message": "Ni najdeno."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Politika zasebnosti"
-  },
-  "whatsNewFeature4": {
-    "message": "Toggle Feedback: kratke animacije in potrditve ob spreminjanju nastavitev."
   },
   "trackerThatDay": {
     "message": "Tisti dan"

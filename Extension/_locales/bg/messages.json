@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Бележки"
   },
-  "whatsNewDesc": {
-    "message": "Вижте най-новите подобрения на интерфейса, които правят All In One още по-бързо и по-елегантно:"
-  },
   "toastPermissionDenied": {
     "message": "Разрешението не е дадено"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Няма данни за този период"
-  },
-  "whatsNewFeature3": {
-    "message": "Поддръжка на фавикони: Фавикони на сайта в списъка за проследяване."
   },
   "swLiveTitlePrefix": {
     "message": "Живо #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Няма валидни данни за проследяване за импортиране."
-  },
-  "whatsNewFeature1": {
-    "message": "Плавни преходи: Плавни слайд анимации между инструментите."
   },
   "systemPageDesc": {
     "message": "Модифицирането е изключено"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Текстът е копиран в клипборда!"
   },
-  "whatsNewFeature2": {
-    "message": "Premium Toasts: Модерна система за уведомяване за важни действия."
-  },
   "fontNotCopied": {
     "message": "Не е копирано"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Няма история"
-  },
-  "whatsNewTitle": {
-    "message": "Какво е новото във версия 1.6"
   },
   "techNotFound": {
     "message": "Не е намерено."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Поверителност"
-  },
-  "whatsNewFeature4": {
-    "message": "Превключване на обратната връзка: Кратки импулсни анимации и потвърждения при промяна на настройките."
   },
   "trackerThatDay": {
     "message": "Този ден"

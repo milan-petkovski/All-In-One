@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Muistiinpanot"
   },
-  "whatsNewDesc": {
-    "message": "Tutustu uusimpiin käyttöliittymäparannuksiin, jotka tekevät All In Onesta entistä nopeamman ja tyylikkäämmän:"
-  },
   "toastPermissionDenied": {
     "message": "Lupaa ei myönnetty"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Ei dataa tälle ajalle"
-  },
-  "whatsNewFeature3": {
-    "message": "Favicon-tuki: Sivuston faviconit seurantaluettelossa."
   },
   "swLiveTitlePrefix": {
     "message": "Live #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Ei kelvollisia tuottavia seurantatietoja."
-  },
-  "whatsNewFeature1": {
-    "message": "Smooth Transitions: Tasaiset diaanimaatiot työkalujen välillä."
   },
   "systemPageDesc": {
     "message": "Muokkaustyökalut on poistettu käytöstä"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Teksti kopioitu leikepöydälle!"
   },
-  "whatsNewFeature2": {
-    "message": "Premium Toast: Moderni ilmoitusjärjestelmä tärkeille toimille."
-  },
   "fontNotCopied": {
     "message": "Ei kopioitu"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Ei live-historiaa"
-  },
-  "whatsNewTitle": {
-    "message": "Mitä uutta versiossa 1.6"
   },
   "techNotFound": {
     "message": "Ei löytynyt."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Tietosuojakäytäntö"
-  },
-  "whatsNewFeature4": {
-    "message": "Vaihda palautetta: Lyhyet pulssianimaatiot ja vahvistukset asetuksia muuttaessa."
   },
   "trackerThatDay": {
     "message": "Se päivä"

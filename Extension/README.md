@@ -4,22 +4,23 @@ This directory contains the Chrome/Chromium browser extension (Manifest V3) for 
 
 ## Structure of the `js/` Directory
 
-| File                 | Role                                                                                         |
-| -------------------- | -------------------------------------------------------------------------------------------- |
-| `popup-core.js`      | Central popup initializer: i18n, dark mode, volume, toast notifications, keyboard navigation |
-| `popup.js`           | Main entry point: imports all modules and initializes components                            |
-| `popup-settings.js`  | Settings panel: language selection, theme switcher, data export                             |
-| `popup-notes.js`     | Notepad (rich-text markdown-ready editor)                                                    |
-| `popup-counter.js`   | Interactive click counter                                                                    |
-| `popup-radio.js`     | Radio IN: live audio streaming engine                                                       |
-| `popup-stopwatch.js` | Precision stopwatch with session history and Kick.com integration                            |
-| `popup-tracker.js`   | Project and task progress tracker                                                            |
-| `popup-tech.js`      | Technology detector: DOM inspection + network stack analysis                                |
-| `background.js`      | Service Worker: message bus, GA analytics tracking, clear-site-data, alarms                 |
-| `content.js`         | Content script: dark mode injection, screen ruler, font finder, copy unlock                 |
-| `marker_engine.js`   | Page marker / highlighter engine (injected on-demand)                                        |
-| `offscreen.js`       | Offscreen document dedicated to audio playback (radio)                                       |
-| `yt.js`              | YouTube content script: return YouTube dislike integration                                  |
+| File                 | Role                                                                                                |
+| -------------------- | --------------------------------------------------------------------------------------------------- |
+| `popup-core.js`      | Central popup initializer: i18n, dark mode, volume, toast notifications, keyboard navigation        |
+| `popup.js`           | Main entry point: imports all modules and initializes components                                    |
+| `popup-settings.js`  | Settings panel: language selection, cookie blocker whitelist, analytics opt-out, full data export   |
+| `popup-notes.js`     | Smart Notes: rich-text editor with math evaluation, date/URL insertion, and backup import/export    |
+| `popup-counter.js`   | Character Counter: live character/word/line counts, SEO snippet validation, and reading time        |
+| `popup-radio.js`     | Radio IN: live audio streaming engine with custom station support and auto-reconnect                |
+| `popup-stopwatch.js` | Precision stopwatch with session history, timestamped laps, and Kick.com live sync                  |
+| `popup-tracker.js`   | Webtime Tracker: per-domain time analytics, daily limits, localhost/dev filter, and backup export   |
+| `popup-tech.js`      | Site Technologies detector: DOM inspection and optional DNS/IP network stack analysis               |
+| `background.js`      | Service Worker: message bus, GA analytics tracking, clear-site-data, alarms                         |
+| `content.js`         | Lightweight content script: dark mode, copy unlock, smart cookie blocker, on-demand tool loader     |
+| `content-tools.js`   | On-demand heavy content tools: color picker, page ruler with aspect ratio, and font finder          |
+| `marker_engine.js`   | Page marker / highlighter engine (injected on-demand)                                               |
+| `offscreen.js`       | Offscreen document dedicated to audio playback (radio) with 150s idle auto-close                    |
+| `yt.js`              | YouTube content script: return YouTube dislike integration                                          |
 
 ## Running Tests
 
@@ -45,22 +46,31 @@ Quick syntax validation across all JavaScript files without running the full lin
 npm run check:js
 ```
 
+## Packaging
+
+Build a clean, store-compliant production ZIP archive in `Extension/dist/`:
+
+```bash
+npm run build:zip
+```
+
 ## Test Suite Structure
 
 ```
 tests/
-  mock-env.mjs              # createMockEnvironment: low-level DOM / Chrome API mock
+  runtime-mock-env.mjs      # createMockEnvironment: low-level DOM / Chrome API mock
   helpers/mock-env.mjs      # createExtensionTestEnv: dual-window simulation (popup + active tab)
   extension-smoke.test.mjs  # Manifest / package sync, locale integrity check
+  hardening.test.mjs        # Security & performance guards: lazy i18n, locale validation, escaping
   runtime-behavior.test.mjs # Integration: core, radio, tech detector, stopwatch
   popup-core.test.mjs       # Unit: escapeHtml, getI18nMsg, switchView, showToast, initCore
-  popup-counter.test.mjs    # Unit: click counter logic
-  popup-notes.test.mjs      # Unit: notepad storage & actions
+  popup-counter.test.mjs    # Unit: character counter, SEO validation & reading time logic
+  popup-notes.test.mjs      # Unit: smart notes storage & actions
   popup-radio.test.mjs      # Unit: radio stream management
   popup-stopwatch.test.mjs  # Unit: start/stop/lap/history/formatting
   popup-tech.test.mjs       # Unit: tech detector engine, icon mappings
-  popup-tracker.test.mjs    # Unit: project tracking logic
-  translations.test.mjs     # Unit: locale key and completeness checks
+  popup-tracker.test.mjs    # Unit: webtime tracker, domain limits & dev filter logic
+  translations.test.mjs     # Unit: locale key, placeholder, and UTF-8 completeness checks
   background-logic.test.mjs # Unit: background worker message handlers
   content-logic.test.mjs    # Unit: content script helper algorithms
   popup-js-smoke.test.mjs   # Smoke: popup.js wiring & popup-settings.js state handling

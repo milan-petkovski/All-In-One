@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Note intelligenti"
   },
-  "whatsNewDesc": {
-    "message": "Scopri gli ultimi miglioramenti dell'interfaccia che rendono All In One ancora più veloce ed elegante:"
-  },
   "toastPermissionDenied": {
     "message": "Autorizzazione non concessa"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Nessun dato per questo periodo"
-  },
-  "whatsNewFeature3": {
-    "message": "Supporto Favicon: favicon del sito nell'elenco dei tracker."
   },
   "swLiveTitlePrefix": {
     "message": "Live #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Nessun dato tracker valido da importare."
-  },
-  "whatsNewFeature1": {
-    "message": "Transizioni fluide: animazioni di diapositive fluide tra gli strumenti."
   },
   "systemPageDesc": {
     "message": "Strumenti disabilitati"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Testo copiato negli appunti!"
   },
-  "whatsNewFeature2": {
-    "message": "Toast Premium: moderno sistema di notifica per azioni importanti."
-  },
   "fontNotCopied": {
     "message": "Non copiato"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Nessuna cronologia"
-  },
-  "whatsNewTitle": {
-    "message": "Novità nella versione 1.6"
   },
   "techNotFound": {
     "message": "Non trovato."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Privacy"
-  },
-  "whatsNewFeature4": {
-    "message": "Attiva/disattiva feedback: brevi animazioni a impulsi e conferme quando si modificano le impostazioni."
   },
   "trackerThatDay": {
     "message": "Quel giorno"

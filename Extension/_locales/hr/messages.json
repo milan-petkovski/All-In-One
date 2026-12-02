@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "Pametne bilješke"
   },
-  "whatsNewDesc": {
-    "message": "Provjerite najnovija poboljšanja sučelja koja All In One čine još bržim i elegantnijim:"
-  },
   "toastPermissionDenied": {
     "message": "Dozvola nije dana"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "Nema podataka za ovaj period"
-  },
-  "whatsNewFeature3": {
-    "message": "Podrška za favikone: favikone web mjesta na popisu za praćenje."
   },
   "swLiveTitlePrefix": {
     "message": "Uživo #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "Nema valjanih tracker podataka za uvoz."
-  },
-  "whatsNewFeature1": {
-    "message": "Glatki prijelazi: Glatke animacije slajdova između alata."
   },
   "systemPageDesc": {
     "message": "Alati za modifikaciju su onemogućeni"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "Tekst kopiran u međuspremnik!"
   },
-  "whatsNewFeature2": {
-    "message": "Premium Toasts: moderan sustav obavijesti o važnim akcijama."
-  },
   "fontNotCopied": {
     "message": "Nije kopirano"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "Nema povijesti uživo"
-  },
-  "whatsNewTitle": {
-    "message": "Što je novo u verziji 1.6"
   },
   "techNotFound": {
     "message": "Nije pronađeno."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "Pravila privatnosti"
-  },
-  "whatsNewFeature4": {
-    "message": "Prebacivanje povratnih informacija: kratke animacije pulsa i potvrde prilikom mijenjanja postavki."
   },
   "trackerThatDay": {
     "message": "Taj dan"

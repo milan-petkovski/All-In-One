@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "સ્માર્ટ નોટ્સ"
   },
-  "whatsNewDesc": {
-    "message": "નવીનતમ ઇન્ટરફેસ સુધારણાઓ તપાસો જે ઓલ ઇન વનને વધુ ઝડપી અને વધુ ભવ્ય બનાવે છે:"
-  },
   "toastPermissionDenied": {
     "message": "પરવાનગી આપવામાં આવી નથી"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "આ સમયગાળા માટે કોઈ ડેટા નથી"
-  },
-  "whatsNewFeature3": {
-    "message": "ફેવિકોન સપોર્ટ: ટ્રેકરની સૂચિમાં સાઇટ ફેવિકોન્સ."
   },
   "swLiveTitlePrefix": {
     "message": "લાઇવ #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "આયાત કરવા માટે કોઈ માન્ય ટ્રેકર ડેટા નથી."
-  },
-  "whatsNewFeature1": {
-    "message": "સ્મૂથ ટ્રાન્ઝિશન: ટૂલ્સ વચ્ચે સ્મૂથ સ્લાઇડ એનિમેશન."
   },
   "systemPageDesc": {
     "message": "ફેરફાર સાધનો અક્ષમ કરેલ છે"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "ટેક્સ્ટ ક્લિપબોર્ડ પર કૉપિ કર્યો!"
   },
-  "whatsNewFeature2": {
-    "message": "પ્રીમિયમ ટોસ્ટ્સ: મહત્વપૂર્ણ ક્રિયાઓ માટે આધુનિક સૂચના સિસ્ટમ."
-  },
   "fontNotCopied": {
     "message": "કૉપિ કર્યું નથી"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "કોઈ લાઇવ ઇતિહાસ નથી"
-  },
-  "whatsNewTitle": {
-    "message": "સંસ્કરણ 1.6 માં નવું શું છે"
   },
   "techNotFound": {
     "message": "મળ્યું નથી."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "ગોપનીયતા નીતિ"
-  },
-  "whatsNewFeature4": {
-    "message": "પ્રતિસાદ ટૉગલ કરો: સેટિંગ્સ બદલતી વખતે ટૂંકા પલ્સ એનિમેશન અને પુષ્ટિકરણ."
   },
   "trackerThatDay": {
     "message": "તે દિવસે"

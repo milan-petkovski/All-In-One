@@ -2,9 +2,6 @@
   "notesTitle": {
     "message": "స్మార్ట్ నోట్స్"
   },
-  "whatsNewDesc": {
-    "message": "ఆల్ ఇన్ వన్‌ని మరింత వేగంగా మరియు సొగసైనదిగా చేసే తాజా ఇంటర్‌ఫేస్ మెరుగుదలలను చూడండి:"
-  },
   "toastPermissionDenied": {
     "message": "అనుమతి ఇవ్వలేదు"
   },
@@ -43,9 +40,6 @@
   },
   "trackerNoData": {
     "message": "ఈ కాలానికి డేటా లేదు"
-  },
-  "whatsNewFeature3": {
-    "message": "ఫేవికాన్ మద్దతు: ట్రాకర్ జాబితాలో సైట్ ఫేవికాన్‌లు."
   },
   "swLiveTitlePrefix": {
     "message": "లైవ్ #"
@@ -91,9 +85,6 @@
   },
   "trackerImportEmpty": {
     "message": "దిగుమతి చేయడానికి చెల్లుబాటు అయ్యే ట్రాకర్ డేటా లేదు."
-  },
-  "whatsNewFeature1": {
-    "message": "స్మూత్ ట్రాన్సిషన్స్: టూల్స్ మధ్య స్లయిడ్ యానిమేషన్‌లను స్మూత్ చేయండి."
   },
   "systemPageDesc": {
     "message": "సవరణ సాధనాలు నిలిపివేయబడ్డాయి"
@@ -173,9 +164,6 @@
   "toastNotesCopied": {
     "message": "టెక్స్ట్ క్లిప్‌బోర్డ్‌కి కాపీ చేయబడింది!"
   },
-  "whatsNewFeature2": {
-    "message": "ప్రీమియం టోస్ట్‌లు: ముఖ్యమైన చర్యల కోసం ఆధునిక నోటిఫికేషన్ సిస్టమ్."
-  },
   "fontNotCopied": {
     "message": "కాపీ చేయబడలేదు"
   },
@@ -244,9 +232,6 @@
   },
   "swNoHistory": {
     "message": "లైవ్ చరిత్ర లేదు"
-  },
-  "whatsNewTitle": {
-    "message": "వెర్షన్ 1.6లో కొత్తవి ఏమిటి"
   },
   "techNotFound": {
     "message": "కనుగొనబడలేదు."
@@ -523,9 +508,6 @@
   },
   "privacyLabel": {
     "message": "గోప్యతా విధానం"
-  },
-  "whatsNewFeature4": {
-    "message": "అభిప్రాయాన్ని టోగుల్ చేయండి: సెట్టింగ్‌లను మార్చేటప్పుడు చిన్న పల్స్ యానిమేషన్‌లు మరియు నిర్ధారణలు."
   },
   "trackerThatDay": {
     "message": "ఆ రోజు"
