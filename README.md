@@ -7,6 +7,7 @@
 
   <p>
     <a href="https://chromewebstore.google.com/detail/hmkcbieabcldlndhjeemggokhlebjoem"><img src="https://img.shields.io/badge/Chrome_Web_Store-Available-blue?logo=googlechrome&logoColor=white" alt="Chrome Web Store" /></a>
+    <img src="https://img.shields.io/badge/Version-1.6.0-00ff88" alt="Version 1.6.0" />
     <img src="https://img.shields.io/badge/Languages-55_Supported-success" alt="55 Languages Supported" />
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-EULA-green" alt="License" /></a>
   </p>
@@ -44,34 +45,6 @@ I am committed to keeping this extension 100% free forever, with zero ads and ze
 💖 [Support my work via PayPal](https://paypal.me/milanwebportal)
 
 Every donation means a lot and helps me maintain and improve the extension. Thank you!
-
-<br>
-
-# 🚀 Extension Installation
-
-**Option 1: Official Store (Recommended)**
-
-_The fastest way to always have the latest version._
-
-1. Visit the [Chrome Web Store](https://chromewebstore.google.com/detail/hmkcbieabcldlndhjeemggokhlebjoem) page
-2. Click the Add to Chrome button
-3. Confirm the installation in the popup window
-4. The extension is immediately ready to use
-
-<br>
-
-**Option 2: Manual Installation (Developer mode)**
-
-_For users who want to install the extension directly via source code._
-
-1. Go to the [Releases](https://github.com/milan-petkovski/All-In-One/releases) section of this repository
-2. Download the latest published All.In.One.zip file
-3. Extract the archive into a separate folder on your computer
-4. Open your browser and navigate to chrome://extensions/
-5. Enable Developer mode in the top right corner
-6. Click the Load unpacked button
-7. Select the folder you previously extracted
-8. The extension is immediately ready to use
 
 <br>
 
