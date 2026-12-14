@@ -49,10 +49,12 @@ for (const item of itemsToCopy) {
   fs.cpSync(src, dest, { recursive: true });
 }
 
-// Kreiranje zip arhive
+// Kreiranje zip arhive (bez "./" prefiksa kako Chrome Web Store ne bi odbio manifest.json)
+const stagedItems = itemsToCopy.filter((item) => fs.existsSync(path.join(stagingDir, item)));
 try {
-  // Pokusavamo sa tar.exe (ugradjen u Windows i Linux/macOS)
-  execSync(`tar -a -c -f "${zipOutputPath}" -C "${stagingDir}" .`, { stdio: 'inherit' });
+  // Pokusavamo sa tar.exe (ugradjen u Windows i Linux/macOS) sa eksplicitnim imenima bez "."
+  const itemArgs = stagedItems.map((item) => `"${item}"`).join(' ');
+  execSync(`tar -a -c -f "${zipOutputPath}" -C "${stagingDir}" ${itemArgs}`, { stdio: 'inherit' });
 } catch {
   // Fallback na PowerShell Compress-Archive ako tar nije dostupan
   const psCmd = `powershell -NoProfile -Command "Compress-Archive -Path '${stagingDir}\\*' -DestinationPath '${zipOutputPath}' -Force"`;
