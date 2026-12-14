@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Daglig grense (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Skriv inn notattekst før du starter AI-assistenten."
+  },
+  "aiNotesError": {
+    "message": "Feil ved behandling av tekst med lokal AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Lokal AI oppsummerer teksten..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI-oppsummering opprettet!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI-oppsummering:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokal AI-assistent (100% gratis)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Innebygd Chrome AI (Gemini Nano) er ikke aktivert på denne enheten."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopier tekst"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopier notater"
+  },
+  "counterTooLarge": {
+    "message": "Teksten overskrider grensen på 1M tegn!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Bytt kanal"
+  },
+  "kickInputPlaceholder": {
+    "message": "Skriv inn Kick-brukernavn"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Stopp Kick-synkronisering"
+  },
+  "kickSyncBtn": {
+    "message": "Synkroniser"
+  },
+  "kickSyncWait": {
+    "message": "Vent..."
+  },
+  "limitOffChip": {
+    "message": "0 (Av)"
+  },
+  "radioPresetsLabel": {
+    "message": "Anbefalte stasjoner:"
+  },
+  "saveBtn": {
+    "message": "LAGRE"
+  },
+  "seoMetaNearLimit": {
+    "message": "Metabeskrivelse: Nær grensen"
+  },
+  "seoMetaOptimal": {
+    "message": "Metabeskrivelse: Optimal"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO-tittel: Nær grensen"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO-tittel: Optimal"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Slett denne økten"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Skriv inn et gyldig kanalnavn"
+  },
+  "toastKickStopped": {
+    "message": "Kick-synkronisering stoppet."
+  },
+  "toastKickSynced": {
+    "message": "Synkronisert med Kick livestream!"
+  },
+  "toastSessionDeleted": {
+    "message": "Økt fjernet fra historikken."
+  },
+  "toastSettingsSaved": {
+    "message": "Innstillinger lagret!"
   }
 }

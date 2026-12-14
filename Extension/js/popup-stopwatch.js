@@ -89,7 +89,7 @@ const swRefreshUI = () => {
 
                             const nameSpan = document.createElement("span");
                             nameSpan.className = "lap-flat-name";
-                            nameSpan.textContent = `Momenat ${lapIndex}`;
+                            nameSpan.textContent = `${getI18nMsg("swMomentLabel", "Momenat ")}${lapIndex}`;
 
                             const timeSpan = document.createElement("b");
                             timeSpan.className = "lap-flat-time";
@@ -98,7 +98,7 @@ const swRefreshUI = () => {
                             const removeBtn = document.createElement("button");
                             removeBtn.className = "lap-x-btn";
                             removeBtn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`;
-                            removeBtn.title = "Ukloni momenat";
+                            removeBtn.title = getI18nMsg("swUndoTitle", "Ukloni momenat");
                             removeBtn.onclick = (e) => {
                                 e.stopPropagation();
                                 // Re-read laps so laps added meanwhile (for example by the shortcut) are not lost.
@@ -187,7 +187,7 @@ const swRenderHistory = () => {
                             }).catch(() => {});
                             swHistoryWriteQueue.then(() => {
                                 swRenderHistory();
-                                showToast("Lajv obrisan iz istorije.", "success");
+                                showToast(getI18nMsg("toastSessionDeleted", "Sesija obrisana iz istorije."), "success");
                             });
                         };
 
@@ -317,12 +317,12 @@ const swRenderHistory = () => {
 const doKickSync = (channelSlug) => {
     const syncBtn = document.getElementById("syncKickBtn");
     if (!channelSlug) {
-        showToast("Unesi ispravno ime kanala", "error");
+        showToast(getI18nMsg("toastKickInvalidChannel", "Unesi ispravno ime kanala"), "error");
         return;
     }
     if (syncBtn) {
         syncBtn.disabled = true;
-        syncBtn.innerText = "Čekaj...";
+        syncBtn.innerText = getI18nMsg("kickSyncWait", "Čekaj...");
     }
     try {
         const pending = chrome.runtime.sendMessage({ action: "sync_kick_live", channelSlug });
@@ -330,9 +330,9 @@ const doKickSync = (channelSlug) => {
     } catch {
         if (syncBtn) {
             syncBtn.disabled = false;
-            syncBtn.innerText = "Sinhronizuj";
+            syncBtn.innerText = getI18nMsg("kickSyncBtn", "Sinhronizuj");
         }
-        showToast("Greška pri slanju poruke", "error");
+        showToast(getI18nMsg("cacheError", "Greška"), "error");
     }
 };
 
@@ -368,11 +368,7 @@ const doFullReset = () => {
                 swUpdateKickUI("");
                 swRefreshUI();
                 swRenderHistory();
-                if (hasLaps) {
-                    showToast("Sinhronizacija je prekinuta i strim je sačuvan.", "success");
-                } else {
-                    showToast("Sinhronizacija sa Kick-om je prekinuta.", "success");
-                }
+                showToast(getI18nMsg("toastKickStopped", "Sinhronizacija sa Kick-om je prekinuta."), "success");
             });
         } else {
             chrome.storage.local.set({ isRunning: false, startTime: 0, currentLaps: [], kickChannel: "" }, () => {
@@ -381,7 +377,7 @@ const doFullReset = () => {
                 swUpdateKickUI("");
                 swRefreshUI();
                 swRenderHistory();
-                showToast("Sinhronizacija sa Kick-om je prekinuta.", "success");
+                showToast(getI18nMsg("toastKickStopped", "Sinhronizacija sa Kick-om je prekinuta."), "success");
             });
         }
     });
@@ -408,11 +404,11 @@ export function initStopwatch() {
         const kickInput = document.createElement("input");
         kickInput.type = "text";
         kickInput.id = "kickChannelInput";
-        kickInput.placeholder = "Unesi Kick korisničko ime";
+        kickInput.placeholder = getI18nMsg("kickInputPlaceholder", "Unesi Kick korisničko ime");
 
         const syncBtn = document.createElement("button");
         syncBtn.id = "syncKickBtn";
-        syncBtn.innerText = "Sinhronizuj";
+        syncBtn.innerText = getI18nMsg("kickSyncBtn", "Sinhronizuj");
 
         inputMode.appendChild(kickInput);
         inputMode.appendChild(syncBtn);
@@ -430,7 +426,7 @@ export function initStopwatch() {
 
         const changeBtn = document.createElement("button");
         changeBtn.id = "kickChangeBtn";
-        changeBtn.title = "Promeni kanal";
+        changeBtn.title = getI18nMsg("kickChangeChannelTooltip", "Promeni kanal");
         changeBtn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>`;
 
         syncedMode.appendChild(channelLabel);
@@ -492,11 +488,7 @@ export function initStopwatch() {
                         swUpdateKickUI("");
                         swRefreshUI();
                         swRenderHistory();
-                        if (hasLaps) {
-                            showToast("Stari strim je sačuvan, možete promeniti kanal.", "success");
-                        } else {
-                            showToast("Možete promeniti kanal.", "success");
-                        }
+                        showToast(getI18nMsg("toastKickStopped", "Sinhronizacija sa Kick-om je prekinuta."), "success");
                     });
                 } else {
                     chrome.storage.local.set({ isRunning: false, startTime: 0, currentLaps: [], kickChannel: "" }, () => {
@@ -675,7 +667,7 @@ export function initStopwatch() {
             const syncBtn = document.getElementById("syncKickBtn");
             if (syncBtn) {
                 syncBtn.disabled = false;
-                syncBtn.innerText = "Sinhronizuj";
+                syncBtn.innerText = getI18nMsg("kickSyncBtn", "Sinhronizuj");
             }
             if (typeof sendResponse === "function") sendResponse({ ok: true });
             if (msg.isLive) {
@@ -700,13 +692,13 @@ export function initStopwatch() {
                     swHistoryWriteQueue.then(() => {
                         kickEditMode = false;
                         swUpdateKickUI(msg.kickChannel || res.kickChannel || "");
-                        showToast("Uspešno sinhronizovano sa Kick lajvom!", "success");
+                        showToast(getI18nMsg("toastKickSynced", "Uspešno sinhronizovano sa Kick lajvom!"), "success");
                         swRefreshUI();
                         if (saveOld) swRenderHistory();
                     });
                 });
             } else {
-                showToast(msg.error || "Došlo je do greške", "error");
+                showToast(msg.error || getI18nMsg("cacheError", "Greška"), "error");
             }
         }
     });

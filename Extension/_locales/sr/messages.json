@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Dnevni limit (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Unesite tekst beleške pre pokretanja AI asistenta."
+  },
+  "aiNotesError": {
+    "message": "Došlo je do greške pri lokalnoj AI obradi teksta."
+  },
+  "aiNotesProcessing": {
+    "message": "Lokalni AI obrađuje tekst..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI sažetak uspešno kreiran!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI Sažetak:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokalni AI asistent (100% besplatno)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Ugrađeni Chrome AI (Gemini Nano) nije omogućen na ovom uređaju."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopiraj tekst"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopiraj beleške"
+  },
+  "counterTooLarge": {
+    "message": "Tekst prelazi maksimalni limit od 1M karaktera!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Promeni kanal"
+  },
+  "kickInputPlaceholder": {
+    "message": "Unesi Kick korisničko ime"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Prekini sinhronizaciju sa Kick-om"
+  },
+  "kickSyncBtn": {
+    "message": "Sinhronizuj"
+  },
+  "kickSyncWait": {
+    "message": "Čekaj..."
+  },
+  "limitOffChip": {
+    "message": "0 (isključi)"
+  },
+  "radioPresetsLabel": {
+    "message": "Preporučene stanice:"
+  },
+  "saveBtn": {
+    "message": "SAČUVAJ"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta opis: Blizu limita"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta opis: Optimalno"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO naslov: Blizu limita"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO naslov: Optimalno"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Obriši ovu sesiju"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Unesi ispravno ime kanala"
+  },
+  "toastKickStopped": {
+    "message": "Sinhronizacija sa Kick-om je prekinuta."
+  },
+  "toastKickSynced": {
+    "message": "Uspešno sinhronizovano sa Kick lajvom!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sesija obrisana iz istorije."
+  },
+  "toastSettingsSaved": {
+    "message": "Podešavanja su sačuvana!"
   }
 }

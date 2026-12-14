@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Kikomo cha kila siku (dakika)"
+  },
+  "aiNotesEmpty": {
+    "message": "Weka maandishi ya dokezo kabla ya kuanzisha msaidizi wa AI."
+  },
+  "aiNotesError": {
+    "message": "Hitilafu katika kuchakata maandishi na AI ya ndani."
+  },
+  "aiNotesProcessing": {
+    "message": "AI ya ndani inafupisha maandishi..."
+  },
+  "aiNotesSuccess": {
+    "message": "Muhtasari wa AI umeundwa!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Muhtasari wa AI:"
+  },
+  "aiNotesTooltip": {
+    "message": "Msaidizi wa AI wa ndani (100% bure)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Chrome AI iliyojengewa ndani (Gemini Nano) haijawashwa kwenye kifaa hiki."
+  },
+  "copyCounterTooltip": {
+    "message": "Nakili maandishi"
+  },
+  "copyNotesTooltip": {
+    "message": "Nakili madokezo"
+  },
+  "counterTooLarge": {
+    "message": "Maandishi yanazidi kikomo cha herufi 1M!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Badilisha kituo"
+  },
+  "kickInputPlaceholder": {
+    "message": "Weka jina la mtumiaji la Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Simamisha ulandanishi wa Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Landanisha"
+  },
+  "kickSyncWait": {
+    "message": "Subiri..."
+  },
+  "limitOffChip": {
+    "message": "0 (Zima)"
+  },
+  "radioPresetsLabel": {
+    "message": "Vituo vinavyopendekezwa:"
+  },
+  "saveBtn": {
+    "message": "HIFADHI"
+  },
+  "seoMetaNearLimit": {
+    "message": "Maelezo ya Meta: Karibu na kikomo"
+  },
+  "seoMetaOptimal": {
+    "message": "Maelezo ya Meta: Bora"
+  },
+  "seoTitleNearLimit": {
+    "message": "Kichwa cha SEO: Karibu na kikomo"
+  },
+  "seoTitleOptimal": {
+    "message": "Kichwa cha SEO: Bora"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Futa kipindi hiki"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Weka jina halali la kituo"
+  },
+  "toastKickStopped": {
+    "message": "Ulandanishi wa Kick umesimamishwa."
+  },
+  "toastKickSynced": {
+    "message": "Imelandanishwa na matangazo ya Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "Kipindi kimeondolewa kwenye historia."
+  },
+  "toastSettingsSaved": {
+    "message": "Mipangilio imehifadhiwa!"
   }
 }

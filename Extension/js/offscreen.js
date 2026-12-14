@@ -57,6 +57,8 @@ function safeSendRuntimeMessage(payload) {
 
 function getAudioContext() {
   if (!audioCtx || audioCtx.state === "closed") {
+    sfxCompressor = null;
+    sfxOutput = null;
     audioCtx = new (window.AudioContext || window.webkitAudioContext)();
   }
   return audioCtx;
@@ -66,8 +68,11 @@ function scheduleAudioContextClose() {
   if (audioCtxCloseTimer) clearTimeout(audioCtxCloseTimer);
   audioCtxCloseTimer = setTimeout(() => {
     if (!audioCtx) return;
-    if (audioCtx.state === "running") return;
-    audioCtx.close().catch(() => { });
+    const ctxToClose = audioCtx;
+    sfxCompressor = null;
+    sfxOutput = null;
+    audioCtx = null;
+    ctxToClose.close().catch(() => { });
   }, 20000);
 }
 
@@ -108,7 +113,7 @@ function setRadioVolume(vol) {
 }
 
 function getSfxOutputNode(ctx) {
-  if (!sfxCompressor || !sfxOutput) {
+  if (!sfxCompressor || !sfxOutput || sfxCompressor.context !== ctx) {
     sfxCompressor = ctx.createDynamicsCompressor();
     sfxCompressor.threshold.setValueAtTime(-20, ctx.currentTime);
     sfxCompressor.knee.setValueAtTime(24, ctx.currentTime);

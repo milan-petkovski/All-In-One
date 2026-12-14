@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "दैनिक मर्यादा (मिनिटे)"
+  },
+  "aiNotesEmpty": {
+    "message": "AI सहाय्यक सुरू करण्यापूर्वी टिपा मजकूर प्रविष्ट करा."
+  },
+  "aiNotesError": {
+    "message": "स्थानिक AI द्वारे मजकूर प्रक्रिया करताना त्रुटी आली."
+  },
+  "aiNotesProcessing": {
+    "message": "स्थानिक AI मजकुराचा सारांश तयार करत आहे..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI सारांश तयार झाला!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI सारांश:"
+  },
+  "aiNotesTooltip": {
+    "message": "स्थानिक AI सहाय्यक (100% मोफत)"
+  },
+  "aiNotesUnavailable": {
+    "message": "या डिव्हाइसवर अंगभूत Chrome AI (Gemini Nano) सक्षम नाही."
+  },
+  "copyCounterTooltip": {
+    "message": "मजकूर कॉपी करा"
+  },
+  "copyNotesTooltip": {
+    "message": "टिपा कॉपी करा"
+  },
+  "counterTooLarge": {
+    "message": "मजकूर 1M वर्णांच्या मर्यादेपेक्षा जास्त आहे!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "चॅनेल बदला"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kick वापरकर्तानाव टाका"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick सिंक थांबवा"
+  },
+  "kickSyncBtn": {
+    "message": "सिंक करा"
+  },
+  "kickSyncWait": {
+    "message": "थांबा..."
+  },
+  "limitOffChip": {
+    "message": "0 (बंद)"
+  },
+  "radioPresetsLabel": {
+    "message": "शिफारस केलेली स्थानके:"
+  },
+  "saveBtn": {
+    "message": "जतन करा"
+  },
+  "seoMetaNearLimit": {
+    "message": "मेटा वर्णन: मर्यादेजवळ"
+  },
+  "seoMetaOptimal": {
+    "message": "मेटा वर्णन: योग्य"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO शीर्षक: मर्यादेजवळ"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO शीर्षक: योग्य"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "हे सत्र हटवा"
+  },
+  "toastKickInvalidChannel": {
+    "message": "वैध चॅनेल नाव प्रविष्ट करा"
+  },
+  "toastKickStopped": {
+    "message": "Kick सिंक थांबवले."
+  },
+  "toastKickSynced": {
+    "message": "Kick लाइव्ह स्ट्रीमशी सिंक झाले!"
+  },
+  "toastSessionDeleted": {
+    "message": "सत्र इतिहासातून काढले."
+  },
+  "toastSettingsSaved": {
+    "message": "सेटिंग्ज जतन झाल्या!"
   }
 }

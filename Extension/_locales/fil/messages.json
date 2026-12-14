@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Araw-araw na limitasyon (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Maglagay ng teksto sa tala bago simulan ang AI assistant."
+  },
+  "aiNotesError": {
+    "message": "Nagkaroon ng error sa pagproseso ng teksto gamit ang lokal na AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Binubuod ng lokal na AI ang teksto..."
+  },
+  "aiNotesSuccess": {
+    "message": "Nagawa na ang buod ng AI!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Buod ng AI:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokal na AI assistant (100% libre)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Hindi naka-enable ang built-in Chrome AI (Gemini Nano) sa device na ito."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopyahin ang teksto"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopyahin ang mga tala"
+  },
+  "counterTooLarge": {
+    "message": "Lumampas ang teksto sa limitasyong 1M karakter!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Palitan ang channel"
+  },
+  "kickInputPlaceholder": {
+    "message": "Ilagay ang Kick username"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Ihinto ang pag-sync ng Kick"
+  },
+  "kickSyncBtn": {
+    "message": "I-sync"
+  },
+  "kickSyncWait": {
+    "message": "Maghintay..."
+  },
+  "limitOffChip": {
+    "message": "0 (Naka-off)"
+  },
+  "radioPresetsLabel": {
+    "message": "Mga inirerekomendang istasyon:"
+  },
+  "saveBtn": {
+    "message": "I-SAVE"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta Description: Malapit sa limitasyon"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta Description: Pinakamainam"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO Title: Malapit sa limitasyon"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO Title: Pinakamainam"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Tanggalin ang session na ito"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Maglagay ng wastong pangalan ng channel"
+  },
+  "toastKickStopped": {
+    "message": "Nahinto ang pag-sync ng Kick."
+  },
+  "toastKickSynced": {
+    "message": "Naka-sync sa Kick live stream!"
+  },
+  "toastSessionDeleted": {
+    "message": "Tinanggal ang session sa kasaysayan."
+  },
+  "toastSettingsSaved": {
+    "message": "Na-save ang mga setting!"
   }
 }

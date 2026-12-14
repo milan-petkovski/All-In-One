@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Dienas limits (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Ievadiet piezīmju tekstu pirms AI asistenta palaišanas."
+  },
+  "aiNotesError": {
+    "message": "Kļūda, apstrādājot tekstu ar lokālo AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Lokālais AI apkopo tekstu..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI kopsavilkums izveidots!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI Kopsavilkums:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokālais AI asistents (100% bezmaksas)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Iebūvētais Chrome AI (Gemini Nano) šajā ierīcē nav iespējots."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopēt tekstu"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopēt piezīmes"
+  },
+  "counterTooLarge": {
+    "message": "Teksts pārsniedz 1M rakstzīmju limitu!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Mainīt kanālu"
+  },
+  "kickInputPlaceholder": {
+    "message": "Ievadiet Kick lietotājvārdu"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Apturēt Kick sinhronizāciju"
+  },
+  "kickSyncBtn": {
+    "message": "Sinhronizēt"
+  },
+  "kickSyncWait": {
+    "message": "Uzgaidiet..."
+  },
+  "limitOffChip": {
+    "message": "0 (Izslēgts)"
+  },
+  "radioPresetsLabel": {
+    "message": "Ieteicamās stacijas:"
+  },
+  "saveBtn": {
+    "message": "SAGLABĀT"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta apraksts: Tuvu limitam"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta apraksts: Optimāli"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO virsraksts: Tuvu limitam"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO virsraksts: Optimāli"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Dzēst šo sesiju"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Ievadiet derīgu kanāla nosaukumu"
+  },
+  "toastKickStopped": {
+    "message": "Kick sinhronizācija apturēta."
+  },
+  "toastKickSynced": {
+    "message": "Sinhronizēts ar Kick tiešraidi!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sesija noņemta no vēstures."
+  },
+  "toastSettingsSaved": {
+    "message": "Iestatījumi saglabāti!"
   }
 }

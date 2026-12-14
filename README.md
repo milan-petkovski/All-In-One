@@ -7,7 +7,7 @@
 
   <p>
     <a href="https://chromewebstore.google.com/detail/hmkcbieabcldlndhjeemggokhlebjoem"><img src="https://img.shields.io/badge/Chrome_Web_Store-Available-blue?logo=googlechrome&logoColor=white" alt="Chrome Web Store" /></a>
-    <img src="https://img.shields.io/badge/Version-1.6.0-00ff88" alt="Version 1.6.0" />
+    <img src="https://img.shields.io/badge/Version-1.6.1-00ff88" alt="Version 1.6.1" />
     <img src="https://img.shields.io/badge/Languages-55_Supported-success" alt="55 Languages Supported" />
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-EULA-green" alt="License" /></a>
   </p>

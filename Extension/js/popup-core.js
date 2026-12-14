@@ -403,13 +403,10 @@ export async function initCore() {
         }
 
         try {
-            const hasPerm = await chrome.permissions.contains({ permissions: ["browsingData"] });
-            if (!hasPerm) {
-                const granted = await chrome.permissions.request({ permissions: ["browsingData"] });
-                if (!granted) {
-                    showToast(getI18nMsg("toastPermissionDenied", "Dozvola nije odobrena"), "error");
-                    return;
-                }
+            const granted = await chrome.permissions.request({ permissions: ["browsingData"] });
+            if (!granted) {
+                showToast(getI18nMsg("toastPermissionDenied", "Dozvola nije odobrena"), "error");
+                return;
             }
         } catch {
             showToast(getI18nMsg("toastPermissionDenied", "Dozvola nije odobrena"), "error");

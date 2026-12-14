@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "일일 제한 (분)"
+  },
+  "aiNotesEmpty": {
+    "message": "AI 어시스턴트를 시작하기 전에 메모 텍스트를 입력하세요."
+  },
+  "aiNotesError": {
+    "message": "로컬 AI 텍스트 처리 중 오류가 발생했습니다."
+  },
+  "aiNotesProcessing": {
+    "message": "로컬 AI가 텍스트를 요약하고 있습니다..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI 요약이 생성되었습니다!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI 요약:"
+  },
+  "aiNotesTooltip": {
+    "message": "로컬 AI 어시스턴트 (100% 무료)"
+  },
+  "aiNotesUnavailable": {
+    "message": "이 기기에서는 내장 Chrome AI(Gemini Nano)가 활성화되어 있지 않습니다."
+  },
+  "copyCounterTooltip": {
+    "message": "텍스트 복사"
+  },
+  "copyNotesTooltip": {
+    "message": "메모 복사"
+  },
+  "counterTooLarge": {
+    "message": "텍스트가 1M자 제한을 초과했습니다!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "채널 변경"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kick 사용자 이름 입력"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick 동기화 중지"
+  },
+  "kickSyncBtn": {
+    "message": "동기화"
+  },
+  "kickSyncWait": {
+    "message": "대기 중..."
+  },
+  "limitOffChip": {
+    "message": "0 (끄기)"
+  },
+  "radioPresetsLabel": {
+    "message": "추천 방송국:"
+  },
+  "saveBtn": {
+    "message": "저장"
+  },
+  "seoMetaNearLimit": {
+    "message": "메타 설명: 한도 근접"
+  },
+  "seoMetaOptimal": {
+    "message": "메타 설명: 최적"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO 제목: 한도 근접"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO 제목: 최적"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "이 세션 삭제"
+  },
+  "toastKickInvalidChannel": {
+    "message": "유효한 채널 이름을 입력하세요"
+  },
+  "toastKickStopped": {
+    "message": "Kick 동기화가 중지되었습니다."
+  },
+  "toastKickSynced": {
+    "message": "Kick 라이브 스트림과 동기화되었습니다!"
+  },
+  "toastSessionDeleted": {
+    "message": "기록에서 세션이 삭제되었습니다."
+  },
+  "toastSettingsSaved": {
+    "message": "설정이 저장되었습니다!"
   }
 }

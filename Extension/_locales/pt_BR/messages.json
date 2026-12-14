@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Limite diário (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Digite texto nas notas antes de iniciar o assistente de IA."
+  },
+  "aiNotesError": {
+    "message": "Erro ao processar o texto com a IA local."
+  },
+  "aiNotesProcessing": {
+    "message": "A IA local está resumindo o texto..."
+  },
+  "aiNotesSuccess": {
+    "message": "Resumo de IA criado!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Resumo de IA:"
+  },
+  "aiNotesTooltip": {
+    "message": "Assistente de IA local (100% grátis)"
+  },
+  "aiNotesUnavailable": {
+    "message": "A IA integrada do Chrome (Gemini Nano) não está ativada neste dispositivo."
+  },
+  "copyCounterTooltip": {
+    "message": "Copiar texto"
+  },
+  "copyNotesTooltip": {
+    "message": "Copiar notas"
+  },
+  "counterTooLarge": {
+    "message": "O texto excede o limite de 1M caracteres!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Alterar canal"
+  },
+  "kickInputPlaceholder": {
+    "message": "Digite o usuário do Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Parar sincronização com o Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Sincronizar"
+  },
+  "kickSyncWait": {
+    "message": "Aguarde..."
+  },
+  "limitOffChip": {
+    "message": "0 (Desligar)"
+  },
+  "radioPresetsLabel": {
+    "message": "Estações recomendadas:"
+  },
+  "saveBtn": {
+    "message": "SALVAR"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta descrição: Perto do limite"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta descrição: Ideal"
+  },
+  "seoTitleNearLimit": {
+    "message": "Título SEO: Perto do limite"
+  },
+  "seoTitleOptimal": {
+    "message": "Título SEO: Ideal"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Excluir esta sessão"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Digite um nome de canal válido"
+  },
+  "toastKickStopped": {
+    "message": "Sincronização com o Kick interrompida."
+  },
+  "toastKickSynced": {
+    "message": "Sincronizado com a live do Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sessão removida do histórico."
+  },
+  "toastSettingsSaved": {
+    "message": "Configurações salvas!"
   }
 }

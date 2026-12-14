@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Päivittäinen raja (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Kirjoita muistiinpanoteksti ennen tekoälyavustajan käynnistämistä."
+  },
+  "aiNotesError": {
+    "message": "Virhe tekstin käsittelyssä paikallisella tekoälyllä."
+  },
+  "aiNotesProcessing": {
+    "message": "Paikallinen tekoäly tiivistää tekstiä..."
+  },
+  "aiNotesSuccess": {
+    "message": "Tekoälytiivistelmä luotu!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Tekoälytiivistelmä:"
+  },
+  "aiNotesTooltip": {
+    "message": "Paikallinen tekoälyavustaja (100% ilmainen)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Sisäänrakennettu Chrome AI (Gemini Nano) ei ole käytössä tällä laitteella."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopioi teksti"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopioi muistiinpanot"
+  },
+  "counterTooLarge": {
+    "message": "Teksti ylittää 1M merkin rajan!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Vaihda kanavaa"
+  },
+  "kickInputPlaceholder": {
+    "message": "Anna Kick-käyttäjänimi"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Lopeta Kick-synkronointi"
+  },
+  "kickSyncBtn": {
+    "message": "Synkronoi"
+  },
+  "kickSyncWait": {
+    "message": "Odota..."
+  },
+  "limitOffChip": {
+    "message": "0 (Pois)"
+  },
+  "radioPresetsLabel": {
+    "message": "Suositellut asemat:"
+  },
+  "saveBtn": {
+    "message": "TALLENNA"
+  },
+  "seoMetaNearLimit": {
+    "message": "Metakuvaus: Lähellä rajaa"
+  },
+  "seoMetaOptimal": {
+    "message": "Metakuvaus: Optimaalinen"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO-otsikko: Lähellä rajaa"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO-otsikko: Optimaalinen"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Poista tämä istunto"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Anna kelvollinen kanavan nimi"
+  },
+  "toastKickStopped": {
+    "message": "Kick-synkronointi pysäytetty."
+  },
+  "toastKickSynced": {
+    "message": "Synkronoitu Kick-livelähetykseen!"
+  },
+  "toastSessionDeleted": {
+    "message": "Istunto poistettu historiasta."
+  },
+  "toastSettingsSaved": {
+    "message": "Asetukset tallennettu!"
   }
 }

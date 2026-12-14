@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Daily limit (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Enter note text before starting the AI assistant."
+  },
+  "aiNotesError": {
+    "message": "Error processing text with local AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Local AI is summarizing text..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI summary created!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI Summary:"
+  },
+  "aiNotesTooltip": {
+    "message": "Local AI assistant (100% free)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Built-in Chrome AI (Gemini Nano) is not enabled on this device."
+  },
+  "copyCounterTooltip": {
+    "message": "Copy text"
+  },
+  "copyNotesTooltip": {
+    "message": "Copy notes"
+  },
+  "counterTooLarge": {
+    "message": "Text exceeds the 1M character limit!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Change channel"
+  },
+  "kickInputPlaceholder": {
+    "message": "Enter Kick username"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Stop Kick synchronization"
+  },
+  "kickSyncBtn": {
+    "message": "Sync"
+  },
+  "kickSyncWait": {
+    "message": "Wait..."
+  },
+  "limitOffChip": {
+    "message": "0 (Off)"
+  },
+  "radioPresetsLabel": {
+    "message": "Recommended stations:"
+  },
+  "saveBtn": {
+    "message": "SAVE"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta Description: Near limit"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta Description: Optimal"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO Title: Near limit"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO Title: Optimal"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Delete this session"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Enter a valid channel name"
+  },
+  "toastKickStopped": {
+    "message": "Kick synchronization stopped."
+  },
+  "toastKickSynced": {
+    "message": "Synced with Kick live stream!"
+  },
+  "toastSessionDeleted": {
+    "message": "Session removed from history."
+  },
+  "toastSettingsSaved": {
+    "message": "Settings saved!"
   }
 }

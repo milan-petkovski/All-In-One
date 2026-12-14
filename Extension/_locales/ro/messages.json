@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Limită zilnică (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Introduceți text în notițe înainte de a porni asistentul AI."
+  },
+  "aiNotesError": {
+    "message": "Eroare la procesarea textului cu AI local."
+  },
+  "aiNotesProcessing": {
+    "message": "AI-ul local rezumă textul..."
+  },
+  "aiNotesSuccess": {
+    "message": "Rezumat AI creat!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Rezumat AI:"
+  },
+  "aiNotesTooltip": {
+    "message": "Asistent AI local (100% gratuit)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Chrome AI integrat (Gemini Nano) nu este activat pe acest dispozitiv."
+  },
+  "copyCounterTooltip": {
+    "message": "Copiază textul"
+  },
+  "copyNotesTooltip": {
+    "message": "Copiază notițele"
+  },
+  "counterTooLarge": {
+    "message": "Textul depășește limita de 1M caractere!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Schimbă canalul"
+  },
+  "kickInputPlaceholder": {
+    "message": "Introdu numele de utilizator Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Oprește sincronizarea Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Sincronizează"
+  },
+  "kickSyncWait": {
+    "message": "Așteaptă..."
+  },
+  "limitOffChip": {
+    "message": "0 (Oprit)"
+  },
+  "radioPresetsLabel": {
+    "message": "Posturi recomandate:"
+  },
+  "saveBtn": {
+    "message": "SALVEAZĂ"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta descriere: Aproape de limită"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta descriere: Optim"
+  },
+  "seoTitleNearLimit": {
+    "message": "Titlu SEO: Aproape de limită"
+  },
+  "seoTitleOptimal": {
+    "message": "Titlu SEO: Optim"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Șterge această sesiune"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Introdu un nume de canal valid"
+  },
+  "toastKickStopped": {
+    "message": "Sincronizarea Kick a fost oprită."
+  },
+  "toastKickSynced": {
+    "message": "Sincronizat cu live-ul Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sesiune eliminată din istoric."
+  },
+  "toastSettingsSaved": {
+    "message": "Setări salvate!"
   }
 }

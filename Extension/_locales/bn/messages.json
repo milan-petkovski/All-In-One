@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "দৈনিক সীমা (মিনিট)"
+  },
+  "aiNotesEmpty": {
+    "message": "AI সহকারী চালু করার আগে নোটের লেখা লিখুন।"
+  },
+  "aiNotesError": {
+    "message": "লোকাল AI দিয়ে লেখা প্রক্রিয়া করতে ত্রুটি হয়েছে।"
+  },
+  "aiNotesProcessing": {
+    "message": "লোকাল AI লেখা সংক্ষিপ্ত করছে..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI সারাংশ তৈরি হয়েছে!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI সারাংশ:"
+  },
+  "aiNotesTooltip": {
+    "message": "লোকাল AI সহকারী (100% ফ্রি)"
+  },
+  "aiNotesUnavailable": {
+    "message": "এই ডিভাইসে বিল্ট-ইন Chrome AI (Gemini Nano) সক্রিয় নয়।"
+  },
+  "copyCounterTooltip": {
+    "message": "টেক্সট কপি করুন"
+  },
+  "copyNotesTooltip": {
+    "message": "নোট কপি করুন"
+  },
+  "counterTooLarge": {
+    "message": "টেক্সট 1M অক্ষরের সীমা অতিক্রম করেছে!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "চ্যানেল পরিবর্তন করুন"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kick ইউজারনেম লিখুন"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick সিঙ্ক বন্ধ করুন"
+  },
+  "kickSyncBtn": {
+    "message": "সিঙ্ক করুন"
+  },
+  "kickSyncWait": {
+    "message": "অপেক্ষা করুন..."
+  },
+  "limitOffChip": {
+    "message": "0 (বন্ধ)"
+  },
+  "radioPresetsLabel": {
+    "message": "প্রস্তাবিত স্টেশন:"
+  },
+  "saveBtn": {
+    "message": "সংরক্ষণ"
+  },
+  "seoMetaNearLimit": {
+    "message": "মেটা বিবরণ: সীমার কাছাকাছি"
+  },
+  "seoMetaOptimal": {
+    "message": "মেটা বিবরণ: আদর্শ"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO শিরোনাম: সীমার কাছাকাছি"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO শিরোনাম: আদর্শ"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "এই সেশন মুছুন"
+  },
+  "toastKickInvalidChannel": {
+    "message": "সঠিক চ্যানেলের নাম লিখুন"
+  },
+  "toastKickStopped": {
+    "message": "Kick সিঙ্ক বন্ধ করা হয়েছে।"
+  },
+  "toastKickSynced": {
+    "message": "Kick লাইভ স্ট্রিমের সাথে সিঙ্ক হয়েছে!"
+  },
+  "toastSessionDeleted": {
+    "message": "সেশন ইতিহাস থেকে সরানো হয়েছে।"
+  },
+  "toastSettingsSaved": {
+    "message": "সেটিংস সংরক্ষিত হয়েছে!"
   }
 }

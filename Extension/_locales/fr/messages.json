@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Limite quotidienne (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Saisissez du texte avant de lancer l'assistant IA."
+  },
+  "aiNotesError": {
+    "message": "Erreur lors du traitement par l'IA locale."
+  },
+  "aiNotesProcessing": {
+    "message": "L'IA locale résume le texte..."
+  },
+  "aiNotesSuccess": {
+    "message": "Résumé IA créé !"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Résumé IA :"
+  },
+  "aiNotesTooltip": {
+    "message": "Assistant IA local (100% gratuit)"
+  },
+  "aiNotesUnavailable": {
+    "message": "L'IA intégrée de Chrome (Gemini Nano) n'est pas activée sur cet appareil."
+  },
+  "copyCounterTooltip": {
+    "message": "Copier le texte"
+  },
+  "copyNotesTooltip": {
+    "message": "Copier les notes"
+  },
+  "counterTooLarge": {
+    "message": "Le texte dépasse la limite de 1M caractères !"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Changer de chaîne"
+  },
+  "kickInputPlaceholder": {
+    "message": "Nom d'utilisateur Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Arrêter la synchronisation Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Sync"
+  },
+  "kickSyncWait": {
+    "message": "Patientez..."
+  },
+  "limitOffChip": {
+    "message": "0 (Désactivé)"
+  },
+  "radioPresetsLabel": {
+    "message": "Stations recommandées :"
+  },
+  "saveBtn": {
+    "message": "ENREGISTRER"
+  },
+  "seoMetaNearLimit": {
+    "message": "Méta-description : Proche limite"
+  },
+  "seoMetaOptimal": {
+    "message": "Méta-description : Optimal"
+  },
+  "seoTitleNearLimit": {
+    "message": "Titre SEO : Proche limite"
+  },
+  "seoTitleOptimal": {
+    "message": "Titre SEO : Optimal"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Supprimer cette session"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Saisissez un nom de chaîne valide"
+  },
+  "toastKickStopped": {
+    "message": "Synchronisation Kick arrêtée."
+  },
+  "toastKickSynced": {
+    "message": "Synchronisé avec le direct Kick !"
+  },
+  "toastSessionDeleted": {
+    "message": "Session supprimée de l'historique."
+  },
+  "toastSettingsSaved": {
+    "message": "Paramètres enregistrés !"
   }
 }

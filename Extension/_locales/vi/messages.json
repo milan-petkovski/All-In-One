@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Giới hạn hàng ngày (phút)"
+  },
+  "aiNotesEmpty": {
+    "message": "Nhập nội dung ghi chú trước khi khởi chạy trợ lý AI."
+  },
+  "aiNotesError": {
+    "message": "Lỗi khi xử lý văn bản bằng AI cục bộ."
+  },
+  "aiNotesProcessing": {
+    "message": "AI cục bộ đang tóm tắt văn bản..."
+  },
+  "aiNotesSuccess": {
+    "message": "Đã tạo bản tóm tắt AI!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Tóm tắt AI:"
+  },
+  "aiNotesTooltip": {
+    "message": "Trợ lý AI cục bộ (miễn phí 100%)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Chrome AI tích hợp (Gemini Nano) chưa được bật trên thiết bị này."
+  },
+  "copyCounterTooltip": {
+    "message": "Sao chép văn bản"
+  },
+  "copyNotesTooltip": {
+    "message": "Sao chép ghi chú"
+  },
+  "counterTooLarge": {
+    "message": "Văn bản vượt quá giới hạn 1M ký tự!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Đổi kênh"
+  },
+  "kickInputPlaceholder": {
+    "message": "Nhập tên người dùng Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Dừng đồng bộ Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Đồng bộ"
+  },
+  "kickSyncWait": {
+    "message": "Đợi..."
+  },
+  "limitOffChip": {
+    "message": "0 (Tắt)"
+  },
+  "radioPresetsLabel": {
+    "message": "Đài đề xuất:"
+  },
+  "saveBtn": {
+    "message": "LƯU"
+  },
+  "seoMetaNearLimit": {
+    "message": "Mô tả Meta: Gần giới hạn"
+  },
+  "seoMetaOptimal": {
+    "message": "Mô tả Meta: Tối ưu"
+  },
+  "seoTitleNearLimit": {
+    "message": "Tiêu đề SEO: Gần giới hạn"
+  },
+  "seoTitleOptimal": {
+    "message": "Tiêu đề SEO: Tối ưu"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Xóa phiên này"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Nhập tên kênh hợp lệ"
+  },
+  "toastKickStopped": {
+    "message": "Đã dừng đồng bộ Kick."
+  },
+  "toastKickSynced": {
+    "message": "Đã đồng bộ với livestream Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "Đã xóa phiên khỏi lịch sử."
+  },
+  "toastSettingsSaved": {
+    "message": "Đã lưu cài đặt!"
   }
 }

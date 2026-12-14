@@ -448,37 +448,65 @@ export function initNotes() {
         trackEvent("notes_ai_click");
         const rawText = noteArea ? (noteArea.innerText || "").trim() : "";
         if (!rawText) {
-            showToast("Unesite tekst beleške pre pokretanja AI asistenta.", "error");
+            showToast(getI18nMsg("aiNotesEmpty", "Unesite tekst beleške pre pokretanja AI asistenta."), "error");
             return;
         }
 
-        const aiObj = (typeof window !== "undefined" && window.ai) || (typeof globalThis !== "undefined" && globalThis.ai);
-        if (!aiObj || !aiObj.languageModel) {
-            showToast("Ugrađeni Chrome AI (Gemini Nano) nije omogućen na ovom uređaju. Funkcija je 100% besplatna i radi lokalno.", "info");
+        const modernLm = typeof globalThis !== "undefined" ? globalThis.LanguageModel : undefined;
+        const legacyLm = (typeof window !== "undefined" && window.ai?.languageModel) || (typeof globalThis !== "undefined" && globalThis.ai?.languageModel);
+
+        if (!modernLm && !legacyLm) {
+            showToast(getI18nMsg("aiNotesUnavailable", "Ugrađeni Chrome AI (Gemini Nano) nije omogućen na ovom uređaju."), "info");
             return;
         }
 
+        const langCode = String(currentLang || "en").split("_")[0].toLowerCase();
+        const isSerbian = langCode === "sr";
+        const systemInstruction = isSerbian
+            ? "Ti si sažet asistent za beleške. Sažmi uneti tekst na srpskom jeziku (ekavica) u 2 do 3 kratke i jasne stavke, direktno i bez uvoda."
+            : `You are a concise note assistant. Summarize the provided text in the user's language (${currentLang || "en"}) into 2 to 3 short, clear bullet points with no preamble.`;
+
+        let session = null;
         try {
-            showToast("Lokalni AI obrađuje tekst...", "info");
-            const capabilities = await aiObj.languageModel.capabilities?.();
-            if (capabilities && capabilities.available === "no") {
-                showToast("Lokalni model nije podržan na trenutnoj konfiguraciji računara.", "error");
+            showToast(getI18nMsg("aiNotesProcessing", "Lokalni AI obrađuje tekst..."), "info");
+
+            if (modernLm && typeof modernLm.create === "function") {
+                if (typeof modernLm.availability === "function") {
+                    const availability = await modernLm.availability();
+                    if (availability === "unavailable" || availability === "no") {
+                        showToast(getI18nMsg("aiNotesUnavailable", "Ugrađeni Chrome AI (Gemini Nano) nije omogućen na ovom uređaju."), "error");
+                        return;
+                    }
+                }
+                session = await modernLm.create({
+                    initialPrompts: [{ role: "system", content: systemInstruction }]
+                });
+            } else if (legacyLm && typeof legacyLm.create === "function") {
+                const capabilities = await legacyLm.capabilities?.();
+                if (capabilities && capabilities.available === "no") {
+                    showToast(getI18nMsg("aiNotesUnavailable", "Ugrađeni Chrome AI (Gemini Nano) nije omogućen na ovom uređaju."), "error");
+                    return;
+                }
+                session = await legacyLm.create({
+                    systemPrompt: systemInstruction
+                });
+            }
+
+            if (!session) {
+                showToast(getI18nMsg("aiNotesUnavailable", "Ugrađeni Chrome AI (Gemini Nano) nije omogućen na ovom uređaju."), "error");
                 return;
             }
 
-            const session = await aiObj.languageModel.create({
-                systemPrompt: "Ti si sažet asistent za beleške. Sažmi uneti tekst na srpskom jeziku u 2 do 3 jasne tačke, direktno i bez uvoda."
-            });
-
             const summary = await session.prompt(rawText);
-            session.destroy?.();
-
             if (summary && summary.trim()) {
-                appendToNotes(`<br><b>Lokalni AI Sažetak:</b><br>${escapeHtml(summary.trim())}<br>`, true);
-                showToast("AI sažetak uspešno kreiran!", "success");
+                const heading = escapeHtml(getI18nMsg("aiNotesSummaryTitle", "AI Sažetak:"));
+                appendToNotes(`<br><b>${heading}</b><br>${escapeHtml(summary.trim())}<br>`, true);
+                showToast(getI18nMsg("aiNotesSuccess", "AI sažetak uspešno kreiran!"), "success");
             }
         } catch {
-            showToast("Došlo je do greške pri lokalnoj AI obradi teksta.", "error");
+            showToast(getI18nMsg("aiNotesError", "Došlo je do greške pri lokalnoj AI obradi teksta."), "error");
+        } finally {
+            try { session?.destroy?.(); } catch {}
         }
     });
 

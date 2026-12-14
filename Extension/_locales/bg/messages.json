@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Дневен лимит (мин)"
+  },
+  "aiNotesEmpty": {
+    "message": "Въведете текст в бележките преди да стартирате AI асистента."
+  },
+  "aiNotesError": {
+    "message": "Грешка при обработката на текста от локалния AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Локалният AI обобщава текста..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI резюмето е създадено!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI Резюме:"
+  },
+  "aiNotesTooltip": {
+    "message": "Локален AI асистент (100% безплатно)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Вграденият Chrome AI (Gemini Nano) не е активиран на това устройство."
+  },
+  "copyCounterTooltip": {
+    "message": "Копирай текста"
+  },
+  "copyNotesTooltip": {
+    "message": "Копирай бележките"
+  },
+  "counterTooLarge": {
+    "message": "Текстът надвишава лимита от 1M символа!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Смени канала"
+  },
+  "kickInputPlaceholder": {
+    "message": "Въведи Kick потребителско име"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Спри синхронизацията с Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Синхр."
+  },
+  "kickSyncWait": {
+    "message": "Изчакай..."
+  },
+  "limitOffChip": {
+    "message": "0 (Изкл.)"
+  },
+  "radioPresetsLabel": {
+    "message": "Препоръчани станции:"
+  },
+  "saveBtn": {
+    "message": "ЗАПАЗИ"
+  },
+  "seoMetaNearLimit": {
+    "message": "Мета описание: Близо до лимита"
+  },
+  "seoMetaOptimal": {
+    "message": "Мета описание: Оптимално"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO заглавие: Близо до лимита"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO заглавие: Оптимално"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Изтрий тази сесия"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Въведи валидно име на канал"
+  },
+  "toastKickStopped": {
+    "message": "Синхронизацията с Kick е спряна."
+  },
+  "toastKickSynced": {
+    "message": "Синхронизирано с Kick на живо!"
+  },
+  "toastSessionDeleted": {
+    "message": "Сесията е премахната от историята."
+  },
+  "toastSettingsSaved": {
+    "message": "Настройките са запазени!"
   }
 }

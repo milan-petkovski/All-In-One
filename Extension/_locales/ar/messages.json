@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "الحد اليومي (دقائق)"
+  },
+  "aiNotesEmpty": {
+    "message": "أدخل نص الملاحظة قبل تشغيل مساعد الذكاء الاصطناعي."
+  },
+  "aiNotesError": {
+    "message": "حدث خطأ أثناء معالجة النص بالذكاء الاصطناعي المحلي."
+  },
+  "aiNotesProcessing": {
+    "message": "يقوم الذكاء الاصطناعي المحلي بتلخيص النص..."
+  },
+  "aiNotesSuccess": {
+    "message": "تم إنشاء ملخص الذكاء الاصطناعي!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "ملخص الذكاء الاصطناعي:"
+  },
+  "aiNotesTooltip": {
+    "message": "مساعد ذكاء اصطناعي محلي (مجاني 100%)"
+  },
+  "aiNotesUnavailable": {
+    "message": "الذكاء الاصطناعي المدمج في Chrome (Gemini Nano) غير مفعل على هذا الجهاز."
+  },
+  "copyCounterTooltip": {
+    "message": "نسخ النص"
+  },
+  "copyNotesTooltip": {
+    "message": "نسخ الملاحظات"
+  },
+  "counterTooLarge": {
+    "message": "النص يتجاوز الحد الأقصى البالغ 1M حرف!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "تغيير القناة"
+  },
+  "kickInputPlaceholder": {
+    "message": "أدخل اسم مستخدم Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "إيقاف مزامنة Kick"
+  },
+  "kickSyncBtn": {
+    "message": "مزامنة"
+  },
+  "kickSyncWait": {
+    "message": "انتظر..."
+  },
+  "limitOffChip": {
+    "message": "0 (إيقاف)"
+  },
+  "radioPresetsLabel": {
+    "message": "المحطات الموصى بها:"
+  },
+  "saveBtn": {
+    "message": "حفظ"
+  },
+  "seoMetaNearLimit": {
+    "message": "الوصف التعريفي: قريب من الحد"
+  },
+  "seoMetaOptimal": {
+    "message": "الوصف التعريفي: مثالي"
+  },
+  "seoTitleNearLimit": {
+    "message": "عنوان SEO: قريب من الحد"
+  },
+  "seoTitleOptimal": {
+    "message": "عنوان SEO: مثالي"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "حذف هذه الجلسة"
+  },
+  "toastKickInvalidChannel": {
+    "message": "أدخل اسم قناة صالحًا"
+  },
+  "toastKickStopped": {
+    "message": "تم إيقاف مزامنة Kick."
+  },
+  "toastKickSynced": {
+    "message": "تمت المزامنة مع بث Kick المباشر!"
+  },
+  "toastSessionDeleted": {
+    "message": "تمت إزالة الجلسة من السجل."
+  },
+  "toastSettingsSaved": {
+    "message": "تم حفظ الإعدادات!"
   }
 }

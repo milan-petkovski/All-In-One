@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Denní limit (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Před spuštěním AI asistenta zadejte text poznámky."
+  },
+  "aiNotesError": {
+    "message": "Chyba při zpracování textu lokální AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Lokální AI shrnuje text..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI shrnutí vytvořeno!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI Shrnutí:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokální AI asistent (100% zdarma)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Vestavěná Chrome AI (Gemini Nano) není na tomto zařízení povolena."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopírovat text"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopírovat poznámky"
+  },
+  "counterTooLarge": {
+    "message": "Text překračuje limit 1M znaků!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Změnit kanál"
+  },
+  "kickInputPlaceholder": {
+    "message": "Zadejte uživatelské jméno Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Zastavit synchronizaci Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Synchronizovat"
+  },
+  "kickSyncWait": {
+    "message": "Čekejte..."
+  },
+  "limitOffChip": {
+    "message": "0 (Vyp.)"
+  },
+  "radioPresetsLabel": {
+    "message": "Doporučené stanice:"
+  },
+  "saveBtn": {
+    "message": "ULOŽIT"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta popis: Blízko limitu"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta popis: Optimální"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO titulek: Blízko limitu"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO titulek: Optimální"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Smazat tuto relaci"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Zadejte platný název kanálu"
+  },
+  "toastKickStopped": {
+    "message": "Synchronizace s Kick zastavena."
+  },
+  "toastKickSynced": {
+    "message": "Synchronizováno s Kick živým přenosem!"
+  },
+  "toastSessionDeleted": {
+    "message": "Relace odstraněna z historie."
+  },
+  "toastSettingsSaved": {
+    "message": "Nastavení uloženo!"
   }
 }

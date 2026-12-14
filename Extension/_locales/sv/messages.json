@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Daglig gräns (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Skriv in anteckningstext innan du startar AI-assistenten."
+  },
+  "aiNotesError": {
+    "message": "Fel vid bearbetning av text med lokal AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Lokal AI sammanfattar texten..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI-sammanfattning skapad!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI-sammanfattning:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokal AI-assistent (100% gratis)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Inbyggd Chrome AI (Gemini Nano) är inte aktiverad på denna enhet."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopiera text"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopiera anteckningar"
+  },
+  "counterTooLarge": {
+    "message": "Texten överskrider gränsen på 1M tecken!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Byt kanal"
+  },
+  "kickInputPlaceholder": {
+    "message": "Ange Kick-användarnamn"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Stoppa Kick-synkronisering"
+  },
+  "kickSyncBtn": {
+    "message": "Synka"
+  },
+  "kickSyncWait": {
+    "message": "Vänta..."
+  },
+  "limitOffChip": {
+    "message": "0 (Av)"
+  },
+  "radioPresetsLabel": {
+    "message": "Rekommenderade stationer:"
+  },
+  "saveBtn": {
+    "message": "SPARA"
+  },
+  "seoMetaNearLimit": {
+    "message": "Metabeskrivning: Nära gränsen"
+  },
+  "seoMetaOptimal": {
+    "message": "Metabeskrivning: Optimal"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO-titel: Nära gränsen"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO-titel: Optimal"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Ta bort denna session"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Ange ett giltigt kanalnamn"
+  },
+  "toastKickStopped": {
+    "message": "Kick-synkronisering stoppad."
+  },
+  "toastKickSynced": {
+    "message": "Synkroniserad med Kick livestream!"
+  },
+  "toastSessionDeleted": {
+    "message": "Session borttagen från historiken."
+  },
+  "toastSettingsSaved": {
+    "message": "Inställningar sparade!"
   }
 }

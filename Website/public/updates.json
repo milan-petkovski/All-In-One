@@ -1,7 +1,21 @@
 [
     {
-        "verzija": "1.6.0",
+        "verzija": "1.6.1",
         "aktivno": true,
+        "sr": {
+            "datum": "14. Decembar 2026.",
+            "naslov": "Stabilnost, Preciznost i Potpuna Lokalizacija",
+            "opis": "Verzija 1.6.1 donosi niz ključnih popravki i unapređenja: uklonjen je kratki tamni bljesak pri učitavanju sajtova kada je Dark Mode isključen, Tech Scanner sada detektuje sve globalne biblioteke i okvire u MAIN svetu bez lažnih pogodaka, ispravljene su prečice za Dark Mode i Enable Copy, Webtime Tracker preciznije prati dnevne limite i ključeve, stabilizovan je Offscreen audio kontekst, lokalni AI u Pametnim beleškama je ažuriran na moderni Chrome LanguageModel API, a svih 55 jezika dobilo je kompletnu lokalizaciju bez ijednog nedostajućeg prevoda."
+        },
+        "en": {
+            "datum": "December 14, 2026",
+            "naslov": "Stability, Precision & Complete Localization",
+            "opis": "Version 1.6.1 delivers major under-the-hood fixes and refinements: eliminated the dark FOUC flash on websites when Dark Mode is disabled, upgraded Tech Scanner to MAIN world detection for accurate global framework scanning without false positives, fixed Dark Mode and Enable Copy keyboard shortcuts, tightened Webtime Tracker daily key parsing and daily limit scoping, hardened Offscreen AudioContext handling, updated Smart Notes AI to the modern Chrome LanguageModel API, and completed 100% UI localization across all 55 supported languages."
+        }
+    },
+    {
+        "verzija": "1.6.0",
+        "aktivno": false,
         "sr": {
             "datum": "5. Novembar 2026.",
             "naslov": "Veliko Unapređenje Alata i Performansi",

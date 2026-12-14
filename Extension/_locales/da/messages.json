@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Daglig grænse (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Indtast notetekst før du starter AI-assistenten."
+  },
+  "aiNotesError": {
+    "message": "Fejl ved behandling af tekst med lokal AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Lokal AI opsummerer teksten..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI-opsummering oprettet!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI-opsummering:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokal AI-assistent (100% gratis)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Indbygget Chrome AI (Gemini Nano) er ikke aktiveret på denne enhed."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopiér tekst"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopiér noter"
+  },
+  "counterTooLarge": {
+    "message": "Teksten overskrider grænsen på 1M tegn!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Skift kanal"
+  },
+  "kickInputPlaceholder": {
+    "message": "Indtast Kick-brugernavn"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Stop Kick-synkronisering"
+  },
+  "kickSyncBtn": {
+    "message": "Synkroniser"
+  },
+  "kickSyncWait": {
+    "message": "Vent..."
+  },
+  "limitOffChip": {
+    "message": "0 (Fra)"
+  },
+  "radioPresetsLabel": {
+    "message": "Anbefalede stationer:"
+  },
+  "saveBtn": {
+    "message": "GEM"
+  },
+  "seoMetaNearLimit": {
+    "message": "Metabeskrivelse: Tæt på grænsen"
+  },
+  "seoMetaOptimal": {
+    "message": "Metabeskrivelse: Optimal"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO-titel: Tæt på grænsen"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO-titel: Optimal"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Slet denne session"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Indtast et gyldigt kanalnavn"
+  },
+  "toastKickStopped": {
+    "message": "Kick-synkronisering stoppet."
+  },
+  "toastKickSynced": {
+    "message": "Synkroniseret med Kick livestream!"
+  },
+  "toastSessionDeleted": {
+    "message": "Session fjernet fra historik."
+  },
+  "toastSettingsSaved": {
+    "message": "Indstillinger gemt!"
   }
 }

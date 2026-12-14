@@ -114,7 +114,6 @@ function runMainContentScript() {
   const copyEvents = ["contextmenu", "copy", "cut", "paste", "selectstart"];
   const stopBlockedEvent = (e) => e.stopImmediatePropagation();
   let cookieObserver = null;
-  let cookieScanTimer = null;
   let cookieWhitelist = [];
 
   const isProtectedAppHost = (hostname) => {
@@ -455,52 +454,70 @@ function runMainContentScript() {
     });
   };
 
+  const isSiteNativelyDark = () => {
+    const html = document.documentElement;
+    if (!html) return false;
+    const body = document.body;
+
+    const themeAttr = [
+      html.getAttribute?.('data-theme'), html.getAttribute?.('data-color-mode'),
+      html.getAttribute?.('data-bs-theme'), html.getAttribute?.('theme'),
+      body?.getAttribute?.('data-theme'), body?.getAttribute?.('theme')
+    ].join(' ').toLowerCase();
+
+    const classStr = ((html.className || "") + " " + (body?.className || "")).toLowerCase();
+
+    if (themeAttr.includes('dark') || classStr.includes('dark') || classStr.includes('night') || themeAttr.includes('night')) {
+      return true;
+    }
+
+    if (!body || typeof window.getComputedStyle !== "function") {
+      return false;
+    }
+
+    let bgColor = null;
+    const elements = [
+      body,
+      html,
+      document.querySelector?.('main'),
+      document.querySelector?.('[role="application"]'),
+      document.querySelector?.('#root'),
+      document.querySelector?.('#__next')
+    ];
+
+    for (const el of elements) {
+      if (!el) continue;
+      const bg = window.getComputedStyle(el)?.backgroundColor;
+      if (bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent' && bg !== '') {
+        bgColor = bg;
+        break;
+      }
+    }
+
+    if (!bgColor) bgColor = 'rgb(255, 255, 255)';
+
+    const rgb = bgColor.match(/\d+/g);
+    if (rgb && rgb.length >= 3) {
+      const luma = 0.299 * parseInt(rgb[0], 10) + 0.587 * parseInt(rgb[1], 10) + 0.114 * parseInt(rgb[2], 10);
+      if (luma < 128) return true;
+    }
+
+    return false;
+  };
+
   // Funkcija za Dark Mode
   const applyDark = (on, isToggle = false) => {
-    let style = document.getElementById("aio-dark-style");
-    let transitionStyle = document.getElementById("aio-dark-transition");
+    let style = document.getElementById?.("aio-dark-style") || null;
+    let transitionStyle = document.getElementById?.("aio-dark-transition") || null;
     const isDarkAlreadyActive = !!style;
 
     if (on) {
-      if (isDarkAlreadyActive) return;
-
-      let isSiteAlreadyDark = false;
-      const html = document.documentElement;
-      const body = document.body;
-
-      const themeAttr = [
-        html.getAttribute('data-theme'), html.getAttribute('data-color-mode'),
-        html.getAttribute('data-bs-theme'), html.getAttribute('theme'),
-        body?.getAttribute('data-theme'), body?.getAttribute('theme')
-      ].join(' ').toLowerCase();
-
-      const classStr = ((html.className || "") + " " + (body?.className || "")).toLowerCase();
-
-      if (themeAttr.includes('dark') || classStr.includes('dark') || classStr.includes('night') || themeAttr.includes('night')) {
-        isSiteAlreadyDark = true;
-      } else {
-        let bgColor = null;
-        const elements = [body, html, document.querySelector('main'), document.querySelector('[role="application"]'), document.querySelector('#root'), document.querySelector('#__next')];
-
-        for (const el of elements) {
-          if (!el) continue;
-          const bg = window.getComputedStyle(el).backgroundColor;
-          if (bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent' && bg !== '') {
-            bgColor = bg;
-            break;
-          }
-        }
-
-        if (!bgColor) bgColor = 'rgb(255, 255, 255)';
-
-        const rgb = bgColor.match(/\d+/g);
-        if (rgb && rgb.length >= 3) {
-          const luma = 0.299 * parseInt(rgb[0]) + 0.587 * parseInt(rgb[1]) + 0.114 * parseInt(rgb[2]);
-          if (luma < 128) isSiteAlreadyDark = true;
-        }
+      if (isSiteNativelyDark()) {
+        if (style) style.remove();
+        if (transitionStyle) transitionStyle.remove();
+        return;
       }
-
-      if (isSiteAlreadyDark) return;
+      if (isDarkAlreadyActive) return;
 
       if (isToggle && !transitionStyle) {
         transitionStyle = document.createElement("style");
@@ -583,40 +600,22 @@ function runMainContentScript() {
     if (style) style.remove();
   };
 
-  let foucStyle = document.createElement("style");
-  foucStyle.id = "aio-fouc-style";
-  foucStyle.innerHTML = `html { background-color: #121212 !important; } html * { visibility: hidden !important; }`;
-  if (document.documentElement) {
-    document.documentElement.appendChild(foucStyle);
-  }
-
-  const foucHardDeadlineTimer = setTimeout(() => {
-    if (foucStyle && foucStyle.parentNode) {
-      foucStyle.remove();
-      foucStyle = null;
-    }
-  }, 2500);
-
   window.aioInitialized = window.aioInitialized || false;
 
   const initializeFeatures = () => {
     if (window.aioInitialized) return;
     window.aioInitialized = true;
 
-    clearTimeout(foucHardDeadlineTimer);
-
     chrome.storage.local.get([host, "nightToggle", "global_vol"], (res) => {
-      if (!res.nightToggle && foucStyle) {
-        foucStyle.remove();
-        foucStyle = null;
-      }
-
       if (res.nightToggle) {
-        if (foucStyle) {
-          foucStyle.remove();
-          foucStyle = null;
+        applyDark(true, false);
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", () => {
+            chrome.storage.local.get(["nightToggle"], (latest) => {
+              if (latest.nightToggle) applyDark(true, false);
+            });
+          }, { once: true });
         }
-        applyDark(true, false); // isToggle = false, bez animacije za instant ucitavanje
       }
 
       if (res[host]) {
@@ -625,17 +624,16 @@ function runMainContentScript() {
         disableCopy();
       }
 
-      applyMasterVolume(getEffectiveVolume(res));
+      const initVol = getEffectiveVolume(res);
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", () => applyMasterVolume(initVol), { once: true });
+      } else {
+        applyMasterVolume(initVol);
+      }
     });
   };
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initializeFeatures);
-
-    setTimeout(() => { if (foucStyle && !window.aioInitialized) initializeFeatures(); }, 800);
-  } else {
-    initializeFeatures();
-  }
+  initializeFeatures();
 
   chrome.storage.onChanged.addListener((changes) => {
     if (changes.nightToggle !== undefined) {
@@ -734,9 +732,9 @@ function runMainContentScript() {
   const disableCookieBlock = () => {
     cookieRescanTimers.forEach((id) => clearTimeout(id));
     cookieRescanTimers = [];
-    if (cookieScanTimer) {
-      clearTimeout(cookieScanTimer);
-      cookieScanTimer = null;
+    if (cookieScanDebounceId) {
+      clearTimeout(cookieScanDebounceId);
+      cookieScanDebounceId = null;
     }
     if (cookieObserver) {
       cookieObserver.disconnect();

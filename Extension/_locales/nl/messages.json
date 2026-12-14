@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Dagelijkse limiet (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Voer notitietekst in voordat je de AI-assistent start."
+  },
+  "aiNotesError": {
+    "message": "Fout bij het verwerken van tekst met lokale AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Lokale AI vat de tekst samen..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI-samenvatting gemaakt!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI-samenvatting:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokale AI-assistent (100% gratis)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Ingebouwde Chrome AI (Gemini Nano) is niet ingeschakeld op dit apparaat."
+  },
+  "copyCounterTooltip": {
+    "message": "Tekst kopiëren"
+  },
+  "copyNotesTooltip": {
+    "message": "Notities kopiëren"
+  },
+  "counterTooLarge": {
+    "message": "Tekst overschrijdt de limiet van 1M tekens!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Kanaal wijzigen"
+  },
+  "kickInputPlaceholder": {
+    "message": "Voer Kick-gebruikersnaam in"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick-synchronisatie stoppen"
+  },
+  "kickSyncBtn": {
+    "message": "Synchroniseren"
+  },
+  "kickSyncWait": {
+    "message": "Wachten..."
+  },
+  "limitOffChip": {
+    "message": "0 (Uit)"
+  },
+  "radioPresetsLabel": {
+    "message": "Aanbevolen zenders:"
+  },
+  "saveBtn": {
+    "message": "OPSLAAN"
+  },
+  "seoMetaNearLimit": {
+    "message": "Metabeschrijving: Bijna limiet"
+  },
+  "seoMetaOptimal": {
+    "message": "Metabeschrijving: Optimaal"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO-titel: Bijna limiet"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO-titel: Optimaal"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Deze sessie verwijderen"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Voer een geldige kanaalnaam in"
+  },
+  "toastKickStopped": {
+    "message": "Kick-synchronisatie gestopt."
+  },
+  "toastKickSynced": {
+    "message": "Gesynchroniseerd met Kick-livestream!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sessie verwijderd uit geschiedenis."
+  },
+  "toastSettingsSaved": {
+    "message": "Instellingen opgeslagen!"
   }
 }

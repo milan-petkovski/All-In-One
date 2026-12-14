@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "தினசரி வரம்பு (நிமிடம்)"
+  },
+  "aiNotesEmpty": {
+    "message": "AI உதவியாளரைத் தொடங்குவதற்கு முன் குறிப்பு உரையை உள்ளிடவும்."
+  },
+  "aiNotesError": {
+    "message": "உள்ளூர் AI உரை செயலாக்கத்தில் பிழை ஏற்பட்டது."
+  },
+  "aiNotesProcessing": {
+    "message": "உள்ளூர் AI உரையைச் சுருக்குகிறது..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI சுருக்கம் உருவாக்கப்பட்டது!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI சுருக்கம்:"
+  },
+  "aiNotesTooltip": {
+    "message": "உள்ளூர் AI உதவியாளர் (100% இலவசம்)"
+  },
+  "aiNotesUnavailable": {
+    "message": "இந்த சாதனத்தில் உள்ளமைக்கப்பட்ட Chrome AI (Gemini Nano) இயக்கப்படவில்லை."
+  },
+  "copyCounterTooltip": {
+    "message": "உரையை நகலெடு"
+  },
+  "copyNotesTooltip": {
+    "message": "குறிப்புகளை நகலெடு"
+  },
+  "counterTooLarge": {
+    "message": "உரை 1M எழுத்து வரம்பை மீறுகிறது!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "சேனலை மாற்று"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kick பயனர்பெயரை உள்ளிடவும்"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick ஒத்திசைவை நிறுத்து"
+  },
+  "kickSyncBtn": {
+    "message": "ஒத்திசை"
+  },
+  "kickSyncWait": {
+    "message": "காத்திருக்கவும்..."
+  },
+  "limitOffChip": {
+    "message": "0 (நிறுத்து)"
+  },
+  "radioPresetsLabel": {
+    "message": "பரிந்துரைக்கப்பட்ட நிலையங்கள்:"
+  },
+  "saveBtn": {
+    "message": "சேமி"
+  },
+  "seoMetaNearLimit": {
+    "message": "மெட்டா விளக்கம்: வரம்பிற்கு அருகில்"
+  },
+  "seoMetaOptimal": {
+    "message": "மெட்டா விளக்கம்: சிறந்தது"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO தலைப்பு: வரம்பிற்கு அருகில்"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO தலைப்பு: சிறந்தது"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "இந்த அமர்வை நீக்கு"
+  },
+  "toastKickInvalidChannel": {
+    "message": "சரியான சேனல் பெயரை உள்ளிடவும்"
+  },
+  "toastKickStopped": {
+    "message": "Kick ஒத்திசைவு நிறுத்தப்பட்டது."
+  },
+  "toastKickSynced": {
+    "message": "Kick நேரலையுடன் ஒத்திசைக்கப்பட்டது!"
+  },
+  "toastSessionDeleted": {
+    "message": "வரலாற்றிலிருந்து அமர்வு நீக்கப்பட்டது."
+  },
+  "toastSettingsSaved": {
+    "message": "அமைப்புகள் சேமிக்கப்பட்டன!"
   }
 }

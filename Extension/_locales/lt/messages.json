@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Dienos limitas (min.)"
+  },
+  "aiNotesEmpty": {
+    "message": "Įveskite užrašų tekstą prieš paleisdami DI asistentą."
+  },
+  "aiNotesError": {
+    "message": "Klaida apdorojant tekstą vietiniu DI."
+  },
+  "aiNotesProcessing": {
+    "message": "Vietinis DI apibendrina tekstą..."
+  },
+  "aiNotesSuccess": {
+    "message": "DI santrauka sukurta!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "DI Santrauka:"
+  },
+  "aiNotesTooltip": {
+    "message": "Vietinis DI asistentas (100% nemokamas)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Integruotas Chrome AI (Gemini Nano) šiame įrenginyje neįjungtas."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopijuoti tekstą"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopijuoti užrašus"
+  },
+  "counterTooLarge": {
+    "message": "Tekstas viršija 1M simbolių ribą!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Keisti kanalą"
+  },
+  "kickInputPlaceholder": {
+    "message": "Įveskite Kick vartotojo vardą"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Stabdyti Kick sinchronizavimą"
+  },
+  "kickSyncBtn": {
+    "message": "Sinchronizuoti"
+  },
+  "kickSyncWait": {
+    "message": "Palaukite..."
+  },
+  "limitOffChip": {
+    "message": "0 (Išjungta)"
+  },
+  "radioPresetsLabel": {
+    "message": "Rekomenduojamos stotys:"
+  },
+  "saveBtn": {
+    "message": "IŠSAUGOTI"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta aprašymas: Arti ribos"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta aprašymas: Optimalu"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO pavadinimas: Arti ribos"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO pavadinimas: Optimalu"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Ištrinti šią sesiją"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Įveskite tinkamą kanalo pavadinimą"
+  },
+  "toastKickStopped": {
+    "message": "Kick sinchronizavimas sustabdytas."
+  },
+  "toastKickSynced": {
+    "message": "Sinchronizuota su Kick tiesiogine transliacija!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sesija pašalinta iš istorijos."
+  },
+  "toastSettingsSaved": {
+    "message": "Nustatymai išsaugoti!"
   }
 }

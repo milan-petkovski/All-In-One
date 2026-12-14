@@ -184,7 +184,7 @@ export async function runTechScanner() {
 
                 chrome.scripting.executeScript({
                     target: { tabId: tabId },
-                    world: "ISOLATED",
+                    world: "MAIN",
                     func: async (foundLabel, noneFoundLabel, catMap, statLabels, networkResults) => {
                         const results = [];
                         const add = (category, name, detail = "") => {
@@ -354,7 +354,7 @@ export async function runTechScanner() {
                         if (links.some(l => l.includes('tailwindcss') || l.includes('tailwind')) || scripts.some(s => s.includes('tailwind')) || document.querySelector('[class*="tw-"]') || document.querySelector('style[data-tailwind]') || document.querySelector('style')?.textContent?.includes('@theme') || document.querySelector('style')?.textContent?.includes('--tw-')) add('Stilovi', 'Tailwind CSS');
                         if (document.querySelector('svg.lucide') || document.querySelector('[data-lucide]') || window.lucide) add('Stilovi', 'Lucide Icons');
                         if (document.querySelector('[class*="shadcn"]') || document.querySelector('[data-radix-collection]')) add('Stilovi', 'Shadcn UI / Radix UI');
-                        if (document.querySelector('[class*="daisy"]') || document.querySelector('[data-theme]')) add('Stilovi', 'DaisyUI');
+                        if (links.some(l => l.includes('daisyui')) || document.querySelector('[class*="daisyui"]')) add('Stilovi', 'DaisyUI');
                         if (document.querySelector('[class*="mantine-"]')) add('Stilovi', 'Mantine');
                         if (window.ChakraUI || document.querySelector('[class*="chakra-"]')) add('Stilovi', 'Chakra UI');
                         if (document.querySelector('[class*="flowbite"]')) add('Stilovi', 'Flowbite');

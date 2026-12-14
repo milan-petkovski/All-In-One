@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "દૈનિક મર્યાદા (મિનિટ)"
+  },
+  "aiNotesEmpty": {
+    "message": "AI સહાયક શરૂ કરતા પહેલા નોંધનો ટેક્સ્ટ દાખલ કરો."
+  },
+  "aiNotesError": {
+    "message": "લોકલ AI દ્વારા ટેક્સ્ટ પ્રોસેસ કરવામાં ભૂલ આવી."
+  },
+  "aiNotesProcessing": {
+    "message": "લોકલ AI ટેક્સ્ટનો સારાંશ બનાવી રહ્યું છે..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI સારાંશ તૈયાર થયો!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI સારાંશ:"
+  },
+  "aiNotesTooltip": {
+    "message": "લોકલ AI સહાયક (100% મફત)"
+  },
+  "aiNotesUnavailable": {
+    "message": "આ ઉપકરણ પર બિલ્ટ-ઇન Chrome AI (Gemini Nano) સક્ષમ નથી."
+  },
+  "copyCounterTooltip": {
+    "message": "ટેક્સ્ટ કૉપિ કરો"
+  },
+  "copyNotesTooltip": {
+    "message": "નોંધો કૉપિ કરો"
+  },
+  "counterTooLarge": {
+    "message": "ટેક્સ્ટ 1M અક્ષરોની મર્યાદા કરતાં વધુ છે!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "ચેનલ બદલો"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kick યુઝરનેમ દાખલ કરો"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick સિંક બંધ કરો"
+  },
+  "kickSyncBtn": {
+    "message": "સિંક કરો"
+  },
+  "kickSyncWait": {
+    "message": "રાહ જુઓ..."
+  },
+  "limitOffChip": {
+    "message": "0 (બંધ)"
+  },
+  "radioPresetsLabel": {
+    "message": "ભલામણ કરેલ સ્ટેશનો:"
+  },
+  "saveBtn": {
+    "message": "સાચવો"
+  },
+  "seoMetaNearLimit": {
+    "message": "મેટા વર્ણન: મર્યાદાની નજીક"
+  },
+  "seoMetaOptimal": {
+    "message": "મેટા વર્ણન: શ્રેષ્ઠ"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO શીર્ષક: મર્યાદાની નજીક"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO શીર્ષક: શ્રેષ્ઠ"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "આ સત્ર કાઢી નાખો"
+  },
+  "toastKickInvalidChannel": {
+    "message": "માન્ય ચેનલ નામ દાખલ કરો"
+  },
+  "toastKickStopped": {
+    "message": "Kick સિંક બંધ થયું."
+  },
+  "toastKickSynced": {
+    "message": "Kick લાઇવ સ્ટ્રીમ સાથે સિંક થયું!"
+  },
+  "toastSessionDeleted": {
+    "message": "સત્ર ઇતિહાસમાંથી દૂર કરાયું."
+  },
+  "toastSettingsSaved": {
+    "message": "સેટિંગ્સ સાચવવામાં આવ્યા!"
   }
 }

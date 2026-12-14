@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Tageslimit (Min.)"
+  },
+  "aiNotesEmpty": {
+    "message": "Gib zuerst Notiztext ein, bevor du den KI-Assistenten startest."
+  },
+  "aiNotesError": {
+    "message": "Fehler bei der lokalen KI-Textverarbeitung."
+  },
+  "aiNotesProcessing": {
+    "message": "Lokale KI fasst den Text zusammen..."
+  },
+  "aiNotesSuccess": {
+    "message": "KI-Zusammenfassung erstellt!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "KI-Zusammenfassung:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokaler KI-Assistent (100% kostenlos)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Integrierte Chrome-KI (Gemini Nano) ist auf diesem Gerät nicht aktiviert."
+  },
+  "copyCounterTooltip": {
+    "message": "Text kopieren"
+  },
+  "copyNotesTooltip": {
+    "message": "Notizen kopieren"
+  },
+  "counterTooLarge": {
+    "message": "Der Text überschreitet das Limit von 1M Zeichen!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Kanal wechseln"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kick-Benutzernamen eingeben"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick-Synchronisierung stoppen"
+  },
+  "kickSyncBtn": {
+    "message": "Sync"
+  },
+  "kickSyncWait": {
+    "message": "Warten..."
+  },
+  "limitOffChip": {
+    "message": "0 (Aus)"
+  },
+  "radioPresetsLabel": {
+    "message": "Empfohlene Sender:"
+  },
+  "saveBtn": {
+    "message": "SPEICHERN"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta-Beschreibung: Nahe Limit"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta-Beschreibung: Optimal"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO-Titel: Nahe Limit"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO-Titel: Optimal"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Diese Sitzung löschen"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Gültigen Kanalnamen eingeben"
+  },
+  "toastKickStopped": {
+    "message": "Kick-Synchronisierung gestoppt."
+  },
+  "toastKickSynced": {
+    "message": "Mit Kick-Livestream synchronisiert!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sitzung aus dem Verlauf entfernt."
+  },
+  "toastSettingsSaved": {
+    "message": "Einstellungen gespeichert!"
   }
 }

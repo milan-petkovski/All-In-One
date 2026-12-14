@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "പ്രതിദിന പരിധി (മിനിറ്റ്)"
+  },
+  "aiNotesEmpty": {
+    "message": "AI സഹായി ആരംഭിക്കുന്നതിന് മുമ്പ് കുറിപ്പ് നൽകുക."
+  },
+  "aiNotesError": {
+    "message": "ലോക്കൽ AI ഉപയോഗിച്ച് ടെക്സ്റ്റ് പ്രോസസ്സ് ചെയ്യുന്നതിൽ പിശക്."
+  },
+  "aiNotesProcessing": {
+    "message": "ലോക്കൽ AI ടെക്സ്റ്റ് സംഗ്രഹിക്കുന്നു..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI സംഗ്രഹം തയ്യാറായി!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI സംഗ്രഹം:"
+  },
+  "aiNotesTooltip": {
+    "message": "ലോക്കൽ AI സഹായി (100% സൗജന്യം)"
+  },
+  "aiNotesUnavailable": {
+    "message": "ഈ ഉപകരണത്തിൽ Chrome AI (Gemini Nano) പ്രവർത്തനക്ഷമമല്ല."
+  },
+  "copyCounterTooltip": {
+    "message": "ടെക്സ്റ്റ് പകർത്തുക"
+  },
+  "copyNotesTooltip": {
+    "message": "കുറിപ്പുകൾ പകർത്തുക"
+  },
+  "counterTooLarge": {
+    "message": "ടെക്സ്റ്റ് 1M അക്ഷരങ്ങളുടെ പരിധി കവിയുന്നു!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "ചാനൽ മാറ്റുക"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kick ഉപയോക്തൃനാമം നൽകുക"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick സമന്വയം നിർത്തുക"
+  },
+  "kickSyncBtn": {
+    "message": "സമന്വയിപ്പിക്കുക"
+  },
+  "kickSyncWait": {
+    "message": "കാത്തിരിക്കുക..."
+  },
+  "limitOffChip": {
+    "message": "0 (ഓഫ്)"
+  },
+  "radioPresetsLabel": {
+    "message": "ശുപാർശ ചെയ്ത സ്റ്റേഷനുകൾ:"
+  },
+  "saveBtn": {
+    "message": "സേവ് ചെയ്യുക"
+  },
+  "seoMetaNearLimit": {
+    "message": "മെറ്റാ വിവരണം: പരിധിക്ക് സമീപം"
+  },
+  "seoMetaOptimal": {
+    "message": "മെറ്റാ വിവരണം: മികച്ചത്"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO ശീർഷകം: പരിധിക്ക് സമീപം"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO ശീർഷകം: മികച്ചത്"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "ഈ സെഷൻ ഇല്ലാതാക്കുക"
+  },
+  "toastKickInvalidChannel": {
+    "message": "സാധുവായ ചാനൽ പേര് നൽകുക"
+  },
+  "toastKickStopped": {
+    "message": "Kick സമന്വയം നിർത്തി."
+  },
+  "toastKickSynced": {
+    "message": "Kick ലൈവ് സ്ട്രീമുമായി സമന്വയിപ്പിച്ചു!"
+  },
+  "toastSessionDeleted": {
+    "message": "സെഷൻ ചരിത്രത്തിൽ നിന്ന് നീക്കം ചെയ്തു."
+  },
+  "toastSettingsSaved": {
+    "message": "ക്രമീകരണങ്ങൾ സംരക്ഷിച്ചു!"
   }
 }

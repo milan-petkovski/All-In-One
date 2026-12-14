@@ -495,8 +495,9 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
     }
 
     if (action === "sw_start_session") {
-        chrome.storage.local.set({ lastLapTime: 0 }).catch(() => { });
-        sendResponse({ ok: true });
+        chrome.storage.local.set({ lastLapTime: 0 })
+            .then(() => sendResponse({ ok: true }))
+            .catch(() => sendResponse({ ok: false }));
         return true;
     }
 
@@ -558,15 +559,18 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
 
     if (action === "shortcut_triggered") {
         const toolAction = request.toolAction;
-        if (!sender?.tab?.id && toolAction !== "dark_mode_toggle" && toolAction !== "enable_copy_toggle") return false;
+        if (!sender?.tab?.id && toolAction !== "dark_mode_toggle") return false;
         if (toolAction === "dark_mode_toggle") {
-            chrome.storage.local.get(['darkMode'], (res) => {
-                chrome.storage.local.set({ darkMode: !res.darkMode });
+            chrome.storage.local.get(['nightToggle'], (res) => {
+                chrome.storage.local.set({ nightToggle: !res.nightToggle });
             });
         } else if (toolAction === "enable_copy_toggle") {
-            chrome.storage.local.get(['copyEnabled'], (res) => {
-                chrome.storage.local.set({ copyEnabled: !res.copyEnabled });
-            });
+            const tabDomain = extractDomain(sender?.tab?.url || "");
+            if (tabDomain) {
+                chrome.storage.local.get([tabDomain], (res) => {
+                    chrome.storage.local.set({ [tabDomain]: !res[tabDomain] });
+                });
+            }
         } else if (toolAction === "page_marker_open") {
             chrome.scripting.executeScript({
                 target: { tabId: sender.tab.id },

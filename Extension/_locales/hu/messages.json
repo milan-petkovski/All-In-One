@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Napi limit (perc)"
+  },
+  "aiNotesEmpty": {
+    "message": "Írj be jegyzetszöveget az AI asszisztens indítása előtt."
+  },
+  "aiNotesError": {
+    "message": "Hiba történt a helyi AI szövegfeldolgozása közben."
+  },
+  "aiNotesProcessing": {
+    "message": "A helyi AI összefoglalja a szöveget..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI összefoglaló elkészült!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI Összefoglaló:"
+  },
+  "aiNotesTooltip": {
+    "message": "Helyi AI asszisztens (100% ingyenes)"
+  },
+  "aiNotesUnavailable": {
+    "message": "A beépített Chrome AI (Gemini Nano) nincs engedélyezve ezen az eszközön."
+  },
+  "copyCounterTooltip": {
+    "message": "Szöveg másolása"
+  },
+  "copyNotesTooltip": {
+    "message": "Jegyzetek másolása"
+  },
+  "counterTooLarge": {
+    "message": "A szöveg túllépi az 1M karakteres korlátot!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Csatorna váltása"
+  },
+  "kickInputPlaceholder": {
+    "message": "Add meg a Kick felhasználónevet"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick szinkronizálás leállítása"
+  },
+  "kickSyncBtn": {
+    "message": "Szinkron"
+  },
+  "kickSyncWait": {
+    "message": "Várj..."
+  },
+  "limitOffChip": {
+    "message": "0 (Ki)"
+  },
+  "radioPresetsLabel": {
+    "message": "Ajánlott állomások:"
+  },
+  "saveBtn": {
+    "message": "MENTÉS"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta leírás: Közel a limithez"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta leírás: Optimális"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO cím: Közel a limithez"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO cím: Optimális"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Munkamenet törlése"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Adj meg érvényes csatornanevet"
+  },
+  "toastKickStopped": {
+    "message": "Kick szinkronizálás leállítva."
+  },
+  "toastKickSynced": {
+    "message": "Szinkronizálva a Kick élő adással!"
+  },
+  "toastSessionDeleted": {
+    "message": "Munkamenet eltávolítva az előzményekből."
+  },
+  "toastSettingsSaved": {
+    "message": "Beállítások mentve!"
   }
 }

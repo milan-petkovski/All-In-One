@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Límit diari (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Introdueix text a les notes abans d'iniciar l'assistent d'IA."
+  },
+  "aiNotesError": {
+    "message": "Error en processar el text amb la IA local."
+  },
+  "aiNotesProcessing": {
+    "message": "La IA local està resumint el text..."
+  },
+  "aiNotesSuccess": {
+    "message": "Resum d'IA creat!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Resum d'IA:"
+  },
+  "aiNotesTooltip": {
+    "message": "Assistent d'IA local (100% gratuït)"
+  },
+  "aiNotesUnavailable": {
+    "message": "La IA integrada de Chrome (Gemini Nano) no està activada en aquest dispositiu."
+  },
+  "copyCounterTooltip": {
+    "message": "Copia el text"
+  },
+  "copyNotesTooltip": {
+    "message": "Copia les notes"
+  },
+  "counterTooLarge": {
+    "message": "El text supera el límit d'1M caràcters!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Canvia de canal"
+  },
+  "kickInputPlaceholder": {
+    "message": "Introdueix l'usuari de Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Atura la sincronització de Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Sincronitza"
+  },
+  "kickSyncWait": {
+    "message": "Espera..."
+  },
+  "limitOffChip": {
+    "message": "0 (Desactivat)"
+  },
+  "radioPresetsLabel": {
+    "message": "Emissores recomanades:"
+  },
+  "saveBtn": {
+    "message": "DESA"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta descripció: Prop del límit"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta descripció: Òptim"
+  },
+  "seoTitleNearLimit": {
+    "message": "Títol SEO: Prop del límit"
+  },
+  "seoTitleOptimal": {
+    "message": "Títol SEO: Òptim"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Elimina aquesta sessió"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Introdueix un nom de canal vàlid"
+  },
+  "toastKickStopped": {
+    "message": "Sincronització de Kick aturada."
+  },
+  "toastKickSynced": {
+    "message": "Sincronitzat amb el directe de Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sessió eliminada de l'historial."
+  },
+  "toastSettingsSaved": {
+    "message": "Configuració desada!"
   }
 }

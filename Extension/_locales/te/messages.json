@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "రోజువారీ పరిమితి (నిమిషాలు)"
+  },
+  "aiNotesEmpty": {
+    "message": "AI సహాయకుడిని ప్రారంభించే ముందు నోట్ టెక్స్ట్ నమోదు చేయండి."
+  },
+  "aiNotesError": {
+    "message": "స్థానిక AI తో టెక్స్ట్ ప్రాసెస్ చేయడంలో లోపం."
+  },
+  "aiNotesProcessing": {
+    "message": "స్థానిక AI టెక్స్ట్‌ను సంగ్రహిస్తోంది..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI సారాంశం రూపొందించబడింది!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI సారాంశం:"
+  },
+  "aiNotesTooltip": {
+    "message": "స్థానిక AI సహాయకుడు (100% ఉచితం)"
+  },
+  "aiNotesUnavailable": {
+    "message": "ఈ పరికరంలో Chrome AI (Gemini Nano) ప్రారంభించబడలేదు."
+  },
+  "copyCounterTooltip": {
+    "message": "టెక్స్ట్ కాపీ చేయండి"
+  },
+  "copyNotesTooltip": {
+    "message": "నోట్స్ కాపీ చేయండి"
+  },
+  "counterTooLarge": {
+    "message": "టెక్స్ట్ 1M అక్షరాల పరిమితిని మించింది!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "ఛానెల్ మార్చండి"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kick యూజర్‌నేమ్ నమోదు చేయండి"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick సింక్ ఆపండి"
+  },
+  "kickSyncBtn": {
+    "message": "సింక్"
+  },
+  "kickSyncWait": {
+    "message": "వేచి ఉండండి..."
+  },
+  "limitOffChip": {
+    "message": "0 (ఆఫ్)"
+  },
+  "radioPresetsLabel": {
+    "message": "సిఫార్సు చేసిన స్టేషన్లు:"
+  },
+  "saveBtn": {
+    "message": "సేవ్ చేయి"
+  },
+  "seoMetaNearLimit": {
+    "message": "మెటా వివరణ: పరిమితికి దగ్గరగా"
+  },
+  "seoMetaOptimal": {
+    "message": "మెటా వివరణ: ఉత్తమం"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO శీర్షిక: పరిమితికి దగ్గరగా"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO శీర్షిక: ఉత్తమం"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "ఈ సెషన్‌ను తొలగించండి"
+  },
+  "toastKickInvalidChannel": {
+    "message": "సరైన ఛానెల్ పేరు నమోదు చేయండి"
+  },
+  "toastKickStopped": {
+    "message": "Kick సింక్ ఆపివేయబడింది."
+  },
+  "toastKickSynced": {
+    "message": "Kick లైవ్ స్ట్రీమ్‌తో సింక్ అయింది!"
+  },
+  "toastSessionDeleted": {
+    "message": "చరిత్ర నుండి సెషన్ తొలగించబడింది."
+  },
+  "toastSettingsSaved": {
+    "message": "సెట్టింగ్‌లు సేవ్ చేయబడ్డాయి!"
   }
 }

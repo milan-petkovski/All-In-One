@@ -286,7 +286,7 @@
       </div>
 
       <div class="radio-presets">
-        <span class="preset-label">Preporučene stanice:</span>
+        <span class="preset-label" data-i18n="radioPresetsLabel">Preporučene stanice:</span>
         <div class="preset-grid">
           <button type="button" class="preset-btn" data-url="">RADIO IN</button>
           <button type="button" class="preset-btn" data-url="https://streaming.tdiradio.com/hit.mp3">HIT FM</button>
@@ -427,7 +427,7 @@
         </svg>
       </button>
       <h1 id="status" data-i18n="stopwatchReady">SPREMAN</h1>
-      <button id="swResetSyncBtn" class="secondary icon-btn refresh-btn" title="Prekini sinhronizaciju sa Kick-om">
+      <button id="swResetSyncBtn" class="secondary icon-btn refresh-btn" data-i18n-title="kickResetSyncTooltip" title="Prekini sinhronizaciju sa Kick-om">
         <svg class="icon-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
           stroke-linecap="round" stroke-linejoin="round">
           <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l.73-.73" />
@@ -524,7 +524,7 @@
           </svg>
           <span data-i18n="dateLabel">Datum</span>
         </button>
-        <button id="aiNotesBtn" class="note-btn" title="Lokalni AI asistent (100% besplatno)">
+        <button id="aiNotesBtn" class="note-btn" data-i18n-title="aiNotesTooltip" title="Lokalni AI asistent (100% besplatno)">
           <svg viewBox="0 0 24 24">
             <path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"></path>
           </svg>
@@ -659,7 +659,7 @@
         <button type="button" class="limit-preset-chip" data-min="30">30m</button>
         <button type="button" class="limit-preset-chip" data-min="60">1h</button>
         <button type="button" class="limit-preset-chip" data-min="120">2h</button>
-        <button type="button" class="limit-preset-chip" data-min="0">0 (isključi)</button>
+        <button type="button" class="limit-preset-chip" data-min="0" data-i18n="limitOffChip">0 (isključi)</button>
       </div>
       <div class="modal-buttons" style="display: flex; gap: 8px; margin-top: 14px;">
         <button id="trackerLimitCancelBtn" class="secondary" data-i18n="cancelBtn" style="flex: 1; padding: 10px; border-radius: 8px;">OTKAŽI</button>

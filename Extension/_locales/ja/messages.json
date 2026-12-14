@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "1日の上限 (分)"
+  },
+  "aiNotesEmpty": {
+    "message": "AIアシスタントを開始する前にメモを入力してください。"
+  },
+  "aiNotesError": {
+    "message": "ローカルAIでのテキスト処理中にエラーが発生しました。"
+  },
+  "aiNotesProcessing": {
+    "message": "ローカルAIがテキストを要約しています..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI要約を作成しました！"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI要約："
+  },
+  "aiNotesTooltip": {
+    "message": "ローカルAIアシスタント（完全無料）"
+  },
+  "aiNotesUnavailable": {
+    "message": "このデバイスでは内蔵Chrome AI（Gemini Nano）が有効になっていません。"
+  },
+  "copyCounterTooltip": {
+    "message": "テキストをコピー"
+  },
+  "copyNotesTooltip": {
+    "message": "メモをコピー"
+  },
+  "counterTooLarge": {
+    "message": "テキストが1M文字の上限を超えています！"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "チャンネルを変更"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kickユーザー名を入力"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick同期を停止"
+  },
+  "kickSyncBtn": {
+    "message": "同期"
+  },
+  "kickSyncWait": {
+    "message": "待機中..."
+  },
+  "limitOffChip": {
+    "message": "0（オフ）"
+  },
+  "radioPresetsLabel": {
+    "message": "おすすめの局："
+  },
+  "saveBtn": {
+    "message": "保存"
+  },
+  "seoMetaNearLimit": {
+    "message": "メタ説明: 上限付近"
+  },
+  "seoMetaOptimal": {
+    "message": "メタ説明: 最適"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEOタイトル: 上限付近"
+  },
+  "seoTitleOptimal": {
+    "message": "SEOタイトル: 最適"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "このセッションを削除"
+  },
+  "toastKickInvalidChannel": {
+    "message": "有効なチャンネル名を入力してください"
+  },
+  "toastKickStopped": {
+    "message": "Kickの同期を停止しました。"
+  },
+  "toastKickSynced": {
+    "message": "Kickライブ配信と同期しました！"
+  },
+  "toastSessionDeleted": {
+    "message": "履歴からセッションを削除しました。"
+  },
+  "toastSettingsSaved": {
+    "message": "設定を保存しました！"
   }
 }

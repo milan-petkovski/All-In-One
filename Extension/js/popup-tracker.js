@@ -14,6 +14,17 @@ let hideDevDomains = false;
 let trackerLimits = {};
 const faviconCache = new Map();
 const faviconInFlight = new Map();
+const TRACKER_DAY_KEY_RE = /^tracker_(\d{4})_(\d{1,2})_(\d{1,2})$/;
+
+function parseTrackerDayKey(key) {
+    const match = TRACKER_DAY_KEY_RE.exec(String(key || ""));
+    if (!match) return null;
+    return {
+        year: Number(match[1]),
+        month: Number(match[2]),
+        day: Number(match[3])
+    };
+}
 
 function isDevDomain(domain) {
     if (!domain) return false;
@@ -170,25 +181,12 @@ function renderStats() {
         }
     }
     const mode = trackerMode.value;
-
-    let storageQuery = null;
-    if (mode === "day" || mode === "month") {
-        const yyyy = selDate.getFullYear();
-        const mm = selDate.getMonth() + 1;
-        storageQuery = [];
-        for (let d = 1; d <= 31; d++) {
-            storageQuery.push(`tracker_${yyyy}_${mm}_${d}`);
-        }
-    }
-
+    const selYear = selDate.getFullYear();
+    const selMonth = selDate.getMonth() + 1;
+    const selDay = selDate.getDate();
     const items = trackerDataCache || {};
-    const scopeItems = storageQuery
-        ? Object.fromEntries(Object.entries(items).filter(([key]) => storageQuery.includes(key)))
-        : items;
 
     {
-        const selKey = `tracker_${selDate.getFullYear()}_${selDate.getMonth() + 1}_${selDate.getDate()}`;
-        const selMonthPrefix = `tracker_${selDate.getFullYear()}_${selDate.getMonth() + 1}_`;
         const listTotals = {};
         let listTotalSec = 0;
         let totalMonth = 0;
@@ -196,29 +194,34 @@ function renderStats() {
         let activeDays = 0;
         let activeDaysInMonth = 0;
 
-        for (const key in scopeItems) {
-            if (!key.startsWith("tracker_")) continue;
-            if (!scopeItems[key] || typeof scopeItems[key] !== "object") continue;
+        for (const key in items) {
+            const parsedKey = parseTrackerDayKey(key);
+            if (!parsedKey) continue;
+            if ((mode === "day" || mode === "month") && (parsedKey.year !== selYear || parsedKey.month !== selMonth)) {
+                continue;
+            }
+            if (!items[key] || typeof items[key] !== "object" || Array.isArray(items[key])) continue;
             let daySum = 0;
-            for (const dom in scopeItems[key]) {
-                const sec = Number(scopeItems[key][dom]);
+            for (const dom in items[key]) {
+                const sec = Number(items[key][dom]);
                 if (Number.isFinite(sec) && sec > 0) daySum += sec;
             }
             if (daySum > 0) {
                 activeDays++;
             }
             totalAll += daySum;
-            if (key.startsWith(selMonthPrefix)) {
+            const isInSelectedMonth = parsedKey.year === selYear && parsedKey.month === selMonth;
+            if (isInSelectedMonth) {
                 totalMonth += daySum;
                 if (daySum > 0) activeDaysInMonth++;
             }
-            const shouldInclude = (mode === "day" && key === selKey) ||
-                (mode === "month" && key.startsWith(selMonthPrefix)) ||
+            const shouldInclude = (mode === "day" && isInSelectedMonth && parsedKey.day === selDay) ||
+                (mode === "month" && isInSelectedMonth) ||
                 (mode === "all");
             if (shouldInclude) {
                 listTotalSec += daySum;
-                for (const dom in scopeItems[key]) {
-                    const sec = Number(scopeItems[key][dom]);
+                for (const dom in items[key]) {
+                    const sec = Number(items[key][dom]);
                     if (!Number.isFinite(sec) || sec <= 0) continue;
                     listTotals[dom] = (listTotals[dom] || 0) + sec;
                 }
@@ -285,7 +288,7 @@ function renderStats() {
             const percent = ((sec / listTotalSec) * 100).toFixed(1);
             const limitMin = Number(trackerLimits[domain]) || 0;
             const limitSec = limitMin * 60;
-            const isExceeded = limitSec > 0 && sec >= limitSec;
+            const isExceeded = mode === "day" && limitSec > 0 && sec >= limitSec;
 
             let limitBadgeHtml = "";
             if (limitMin > 0) {
@@ -548,7 +551,7 @@ export function initTracker() {
                 const MAX_TRACKER_EXPORT_BYTES = 10 * 1024 * 1024;
                 let accumulatedBytes = 0;
                 for (const key in items) {
-                    if (key.startsWith("tracker_")) {
+                    if (parseTrackerDayKey(key) && items[key] && typeof items[key] === "object" && !Array.isArray(items[key])) {
                         const jsonChunk = JSON.stringify(items[key]);
                         const chunkBytes = getUtf8ByteLength(jsonChunk);
                         if (accumulatedBytes + chunkBytes > MAX_TRACKER_EXPORT_BYTES) {
@@ -589,7 +592,7 @@ export function initTracker() {
                 const parsed = JSON.parse(raw);
                 const data = {};
                 Object.keys(parsed || {}).forEach((key) => {
-                    if (key.startsWith("tracker_") && parsed[key] && typeof parsed[key] === "object") {
+                    if (parseTrackerDayKey(key) && parsed[key] && typeof parsed[key] === "object" && !Array.isArray(parsed[key])) {
                         const cleanDay = {};
                         Object.keys(parsed[key]).forEach((domain) => {
                             const sec = Number(parsed[key][domain]);

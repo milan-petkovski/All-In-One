@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Batas harian (menit)"
+  },
+  "aiNotesEmpty": {
+    "message": "Masukkan teks catatan sebelum memulai asisten AI."
+  },
+  "aiNotesError": {
+    "message": "Kesalahan saat memproses teks dengan AI lokal."
+  },
+  "aiNotesProcessing": {
+    "message": "AI lokal sedang meringkas teks..."
+  },
+  "aiNotesSuccess": {
+    "message": "Ringkasan AI berhasil dibuat!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Ringkasan AI:"
+  },
+  "aiNotesTooltip": {
+    "message": "Asisten AI lokal (100% gratis)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Chrome AI bawaan (Gemini Nano) tidak diaktifkan di perangkat ini."
+  },
+  "copyCounterTooltip": {
+    "message": "Salin teks"
+  },
+  "copyNotesTooltip": {
+    "message": "Salin catatan"
+  },
+  "counterTooLarge": {
+    "message": "Teks melebihi batas 1M karakter!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Ganti saluran"
+  },
+  "kickInputPlaceholder": {
+    "message": "Masukkan nama pengguna Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Hentikan sinkronisasi Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Sinkronkan"
+  },
+  "kickSyncWait": {
+    "message": "Tunggu..."
+  },
+  "limitOffChip": {
+    "message": "0 (Mati)"
+  },
+  "radioPresetsLabel": {
+    "message": "Stasiun rekomendasi:"
+  },
+  "saveBtn": {
+    "message": "SIMPAN"
+  },
+  "seoMetaNearLimit": {
+    "message": "Deskripsi Meta: Mendekati batas"
+  },
+  "seoMetaOptimal": {
+    "message": "Deskripsi Meta: Optimal"
+  },
+  "seoTitleNearLimit": {
+    "message": "Judul SEO: Mendekati batas"
+  },
+  "seoTitleOptimal": {
+    "message": "Judul SEO: Optimal"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Hapus sesi ini"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Masukkan nama saluran yang valid"
+  },
+  "toastKickStopped": {
+    "message": "Sinkronisasi Kick dihentikan."
+  },
+  "toastKickSynced": {
+    "message": "Tersinkronisasi dengan siaran langsung Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sesi dihapus dari riwayat."
+  },
+  "toastSettingsSaved": {
+    "message": "Pengaturan disimpan!"
   }
 }

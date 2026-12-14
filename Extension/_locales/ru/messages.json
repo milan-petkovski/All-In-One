@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Дневной лимит (мин)"
+  },
+  "aiNotesEmpty": {
+    "message": "Введите текст заметки перед запуском ИИ-помощника."
+  },
+  "aiNotesError": {
+    "message": "Ошибка при обработке текста локальным ИИ."
+  },
+  "aiNotesProcessing": {
+    "message": "Локальный ИИ сокращает текст..."
+  },
+  "aiNotesSuccess": {
+    "message": "Резюме ИИ создано!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Резюме ИИ:"
+  },
+  "aiNotesTooltip": {
+    "message": "Локальный ИИ-помощник (100% бесплатно)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Встроенный Chrome AI (Gemini Nano) не включен на этом устройстве."
+  },
+  "copyCounterTooltip": {
+    "message": "Копировать текст"
+  },
+  "copyNotesTooltip": {
+    "message": "Копировать заметки"
+  },
+  "counterTooLarge": {
+    "message": "Текст превышает лимит в 1M символов!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Сменить канал"
+  },
+  "kickInputPlaceholder": {
+    "message": "Введите имя канала Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Остановить синхронизацию Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Синхр."
+  },
+  "kickSyncWait": {
+    "message": "Ждите..."
+  },
+  "limitOffChip": {
+    "message": "0 (Выкл.)"
+  },
+  "radioPresetsLabel": {
+    "message": "Рекомендуемые станции:"
+  },
+  "saveBtn": {
+    "message": "СОХРАНИТЬ"
+  },
+  "seoMetaNearLimit": {
+    "message": "Мета-описание: Близко к лимиту"
+  },
+  "seoMetaOptimal": {
+    "message": "Мета-описание: Оптимально"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO-заголовок: Близко к лимиту"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO-заголовок: Оптимально"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Удалить эту сессию"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Введите корректное имя канала"
+  },
+  "toastKickStopped": {
+    "message": "Синхронизация с Kick остановлена."
+  },
+  "toastKickSynced": {
+    "message": "Синхронизировано со стримом Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "Сессия удалена из истории."
+  },
+  "toastSettingsSaved": {
+    "message": "Настройки сохранены!"
   }
 }

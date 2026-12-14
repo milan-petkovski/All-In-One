@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "每日限制 (分鐘)"
+  },
+  "aiNotesEmpty": {
+    "message": "啟動AI助理前請先輸入筆記文字。"
+  },
+  "aiNotesError": {
+    "message": "使用本機AI處理文字時發生錯誤。"
+  },
+  "aiNotesProcessing": {
+    "message": "本機AI正在摘要文字..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI摘要已建立！"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI摘要："
+  },
+  "aiNotesTooltip": {
+    "message": "本機AI助理（100%免費）"
+  },
+  "aiNotesUnavailable": {
+    "message": "此裝置未啟用內建Chrome AI（Gemini Nano）。"
+  },
+  "copyCounterTooltip": {
+    "message": "複製文字"
+  },
+  "copyNotesTooltip": {
+    "message": "複製筆記"
+  },
+  "counterTooLarge": {
+    "message": "文字超過1M字元上限！"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "變更頻道"
+  },
+  "kickInputPlaceholder": {
+    "message": "輸入Kick使用者名稱"
+  },
+  "kickResetSyncTooltip": {
+    "message": "停止Kick同步"
+  },
+  "kickSyncBtn": {
+    "message": "同步"
+  },
+  "kickSyncWait": {
+    "message": "請稍候..."
+  },
+  "limitOffChip": {
+    "message": "0（關閉）"
+  },
+  "radioPresetsLabel": {
+    "message": "推薦電台："
+  },
+  "saveBtn": {
+    "message": "儲存"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta描述：接近上限"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta描述：最佳"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO標題：接近上限"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO標題：最佳"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "刪除此工作階段"
+  },
+  "toastKickInvalidChannel": {
+    "message": "請輸入有效的頻道名稱"
+  },
+  "toastKickStopped": {
+    "message": "Kick同步已停止。"
+  },
+  "toastKickSynced": {
+    "message": "已與Kick直播同步！"
+  },
+  "toastSessionDeleted": {
+    "message": "已從歷史記錄中移除工作階段。"
+  },
+  "toastSettingsSaved": {
+    "message": "設定已儲存！"
   }
 }

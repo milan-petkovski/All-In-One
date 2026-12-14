@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Päevane limiit (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Sisesta märkmete tekst enne AI-abilise käivitamist."
+  },
+  "aiNotesError": {
+    "message": "Viga teksti töötlemisel kohaliku AI-ga."
+  },
+  "aiNotesProcessing": {
+    "message": "Kohalik AI teeb tekstist kokkuvõtte..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI kokkuvõte loodud!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI Kokkuvõte:"
+  },
+  "aiNotesTooltip": {
+    "message": "Kohalik AI-abiline (100% tasuta)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Sisseehitatud Chrome AI (Gemini Nano) pole selles seadmes lubatud."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopeeri tekst"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopeeri märkmed"
+  },
+  "counterTooLarge": {
+    "message": "Tekst ületab 1M tähemärgi piiri!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Vaheta kanalit"
+  },
+  "kickInputPlaceholder": {
+    "message": "Sisesta Kick kasutajanimi"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Peata Kick sünkroonimine"
+  },
+  "kickSyncBtn": {
+    "message": "Sünkrooni"
+  },
+  "kickSyncWait": {
+    "message": "Oota..."
+  },
+  "limitOffChip": {
+    "message": "0 (Väljas)"
+  },
+  "radioPresetsLabel": {
+    "message": "Soovitatud jaamad:"
+  },
+  "saveBtn": {
+    "message": "SALVESTA"
+  },
+  "seoMetaNearLimit": {
+    "message": "Metakirjeldus: Piiri lähedal"
+  },
+  "seoMetaOptimal": {
+    "message": "Metakirjeldus: Optimaalne"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO pealkiri: Piiri lähedal"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO pealkiri: Optimaalne"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Kustuta see seanss"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Sisesta kehtiv kanali nimi"
+  },
+  "toastKickStopped": {
+    "message": "Kick sünkroonimine peatatud."
+  },
+  "toastKickSynced": {
+    "message": "Sünkroonitud Kick otseülekandega!"
+  },
+  "toastSessionDeleted": {
+    "message": "Seanss eemaldatud ajaloost."
+  },
+  "toastSettingsSaved": {
+    "message": "Seaded salvestatud!"
   }
 }

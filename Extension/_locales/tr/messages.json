@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Günlük limit (dk)"
+  },
+  "aiNotesEmpty": {
+    "message": "AI asistanını başlatmadan önce not metni girin."
+  },
+  "aiNotesError": {
+    "message": "Yerel AI ile metin işlenirken hata oluştu."
+  },
+  "aiNotesProcessing": {
+    "message": "Yerel AI metni özetliyor..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI özeti oluşturuldu!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI Özeti:"
+  },
+  "aiNotesTooltip": {
+    "message": "Yerel AI asistanı (%100 ücretsiz)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Yerleşik Chrome AI (Gemini Nano) bu cihazda etkin değil."
+  },
+  "copyCounterTooltip": {
+    "message": "Metni kopyala"
+  },
+  "copyNotesTooltip": {
+    "message": "Notları kopyala"
+  },
+  "counterTooLarge": {
+    "message": "Metin 1M karakter sınırını aşıyor!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Kanalı değiştir"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kick kullanıcı adını girin"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick senkronizasyonunu durdur"
+  },
+  "kickSyncBtn": {
+    "message": "Senkronize et"
+  },
+  "kickSyncWait": {
+    "message": "Bekleyin..."
+  },
+  "limitOffChip": {
+    "message": "0 (Kapalı)"
+  },
+  "radioPresetsLabel": {
+    "message": "Önerilen istasyonlar:"
+  },
+  "saveBtn": {
+    "message": "KAYDET"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta Açıklama: Sınıra yakın"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta Açıklama: İdeal"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO Başlığı: Sınıra yakın"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO Başlığı: İdeal"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Bu oturumu sil"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Geçerli bir kanal adı girin"
+  },
+  "toastKickStopped": {
+    "message": "Kick senkronizasyonu durduruldu."
+  },
+  "toastKickSynced": {
+    "message": "Kick canlı yayını ile senkronize edildi!"
+  },
+  "toastSessionDeleted": {
+    "message": "Oturum geçmişten kaldırıldı."
+  },
+  "toastSettingsSaved": {
+    "message": "Ayarlar kaydedildi!"
   }
 }

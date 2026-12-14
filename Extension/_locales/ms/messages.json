@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Had harian (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Masukkan teks nota sebelum memulakan pembantu AI."
+  },
+  "aiNotesError": {
+    "message": "Ralat memproses teks dengan AI tempatan."
+  },
+  "aiNotesProcessing": {
+    "message": "AI tempatan sedang meringkaskan teks..."
+  },
+  "aiNotesSuccess": {
+    "message": "Ringkasan AI berjaya dicipta!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Ringkasan AI:"
+  },
+  "aiNotesTooltip": {
+    "message": "Pembantu AI tempatan (100% percuma)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Chrome AI terbina dalam (Gemini Nano) tidak didayakan pada peranti ini."
+  },
+  "copyCounterTooltip": {
+    "message": "Salin teks"
+  },
+  "copyNotesTooltip": {
+    "message": "Salin nota"
+  },
+  "counterTooLarge": {
+    "message": "Teks melebihi had 1M aksara!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Tukar saluran"
+  },
+  "kickInputPlaceholder": {
+    "message": "Masukkan nama pengguna Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Hentikan penyegerakan Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Segerak"
+  },
+  "kickSyncWait": {
+    "message": "Tunggu..."
+  },
+  "limitOffChip": {
+    "message": "0 (Mati)"
+  },
+  "radioPresetsLabel": {
+    "message": "Stesen disyorkan:"
+  },
+  "saveBtn": {
+    "message": "SIMPAN"
+  },
+  "seoMetaNearLimit": {
+    "message": "Perihalan Meta: Hampir had"
+  },
+  "seoMetaOptimal": {
+    "message": "Perihalan Meta: Optimum"
+  },
+  "seoTitleNearLimit": {
+    "message": "Tajuk SEO: Hampir had"
+  },
+  "seoTitleOptimal": {
+    "message": "Tajuk SEO: Optimum"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Padam sesi ini"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Masukkan nama saluran yang sah"
+  },
+  "toastKickStopped": {
+    "message": "Penyegerakan Kick dihentikan."
+  },
+  "toastKickSynced": {
+    "message": "Disegerakkan dengan siaran langsung Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sesi dibuang daripada sejarah."
+  },
+  "toastSettingsSaved": {
+    "message": "Tetapan disimpan!"
   }
 }

@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "حد روزانه (دقیقه)"
+  },
+  "aiNotesEmpty": {
+    "message": "پیش از اجرای دستیار هوش مصنوعی، متن یادداشت را وارد کنید."
+  },
+  "aiNotesError": {
+    "message": "خطا در پردازش متن با هوش مصنوعی محلی."
+  },
+  "aiNotesProcessing": {
+    "message": "هوش مصنوعی محلی در حال خلاصه‌سازی متن است..."
+  },
+  "aiNotesSuccess": {
+    "message": "خلاصه هوش مصنوعی ایجاد شد!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "خلاصه هوش مصنوعی:"
+  },
+  "aiNotesTooltip": {
+    "message": "دستیار هوش مصنوعی محلی (۱۰۰٪ رایگان)"
+  },
+  "aiNotesUnavailable": {
+    "message": "هوش مصنوعی داخلی کروم (Gemini Nano) در این دستگاه فعال نیست."
+  },
+  "copyCounterTooltip": {
+    "message": "کپی متن"
+  },
+  "copyNotesTooltip": {
+    "message": "کپی یادداشت‌ها"
+  },
+  "counterTooLarge": {
+    "message": "متن از حد مجاز 1M کاراکتر بیشتر است!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "تغییر کانال"
+  },
+  "kickInputPlaceholder": {
+    "message": "نام کاربری Kick را وارد کنید"
+  },
+  "kickResetSyncTooltip": {
+    "message": "توقف همگام‌سازی Kick"
+  },
+  "kickSyncBtn": {
+    "message": "همگام‌سازی"
+  },
+  "kickSyncWait": {
+    "message": "صبر کنید..."
+  },
+  "limitOffChip": {
+    "message": "0 (خاموش)"
+  },
+  "radioPresetsLabel": {
+    "message": "ایستگاه‌های پیشنهادی:"
+  },
+  "saveBtn": {
+    "message": "ذخیره"
+  },
+  "seoMetaNearLimit": {
+    "message": "توضیحات متا: نزدیک به حد مجاز"
+  },
+  "seoMetaOptimal": {
+    "message": "توضیحات متا: بهینه"
+  },
+  "seoTitleNearLimit": {
+    "message": "عنوان سئو: نزدیک به حد مجاز"
+  },
+  "seoTitleOptimal": {
+    "message": "عنوان سئو: بهینه"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "حذف این نشست"
+  },
+  "toastKickInvalidChannel": {
+    "message": "نام کانال معتبر وارد کنید"
+  },
+  "toastKickStopped": {
+    "message": "همگام‌سازی Kick متوقف شد."
+  },
+  "toastKickSynced": {
+    "message": "با پخش زنده Kick همگام‌سازی شد!"
+  },
+  "toastSessionDeleted": {
+    "message": "نشست از تاریخچه حذف شد."
+  },
+  "toastSettingsSaved": {
+    "message": "تنظیمات ذخیره شد!"
   }
 }

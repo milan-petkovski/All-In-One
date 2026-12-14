@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "የዕለት ገደብ (ደቂቃዎች)"
+  },
+  "aiNotesEmpty": {
+    "message": "AI ረዳቱን ከመጀመርዎ በፊት የማስታወሻ ጽሑፍ ያስገቡ።"
+  },
+  "aiNotesError": {
+    "message": "ጽሑፉን በአካባቢያዊ AI በማስኬድ ላይ ስህተት ተፈጥሯል።"
+  },
+  "aiNotesProcessing": {
+    "message": "አካባቢያዊ AI ጽሑፉን እያጠቃለለ ነው..."
+  },
+  "aiNotesSuccess": {
+    "message": "የAI ማጠቃለያ ተፈጥሯል!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "የAI ማጠቃለያ፡"
+  },
+  "aiNotesTooltip": {
+    "message": "አካባቢያዊ AI ረዳት (100% ነፃ)"
+  },
+  "aiNotesUnavailable": {
+    "message": "የChrome አብሮገነብ AI (Gemini Nano) በዚህ መሣሪያ ላይ አልነቃም።"
+  },
+  "copyCounterTooltip": {
+    "message": "ጽሑፍ ቅዳ"
+  },
+  "copyNotesTooltip": {
+    "message": "ማስታወሻዎችን ቅዳ"
+  },
+  "counterTooLarge": {
+    "message": "ጽሑፉ ከ1M ቁምፊ ገደብ አልፏል!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "ቻናል ቀይር"
+  },
+  "kickInputPlaceholder": {
+    "message": "የKick የተጠቃሚ ስም ያስገቡ"
+  },
+  "kickResetSyncTooltip": {
+    "message": "የKick ማመሳሰልን አቁም"
+  },
+  "kickSyncBtn": {
+    "message": "አመሳስል"
+  },
+  "kickSyncWait": {
+    "message": "ይጠብቁ..."
+  },
+  "limitOffChip": {
+    "message": "0 (አጥፋ)"
+  },
+  "radioPresetsLabel": {
+    "message": "የሚመከሩ ጣቢያዎች፡"
+  },
+  "saveBtn": {
+    "message": "አስቀምጥ"
+  },
+  "seoMetaNearLimit": {
+    "message": "ሜታ መግለጫ፡ ወደ ገደብ ተጠግቷል"
+  },
+  "seoMetaOptimal": {
+    "message": "ሜታ መግለጫ፡ ተስማሚ"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO ርዕስ፡ ወደ ገደብ ተጠግቷል"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO ርዕስ፡ ተስማሚ"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "ይህን ክፍለ ጊዜ ሰርዝ"
+  },
+  "toastKickInvalidChannel": {
+    "message": "ትክክለኛ የቻናል ስም ያስገቡ"
+  },
+  "toastKickStopped": {
+    "message": "የKick ማመሳሰል ቆሟል።"
+  },
+  "toastKickSynced": {
+    "message": "ከKick ቀጥታ ስርጭት ጋር ተመሳስሏል!"
+  },
+  "toastSessionDeleted": {
+    "message": "ክፍለ ጊዜው ከታሪክ ተወግዷል።"
+  },
+  "toastSettingsSaved": {
+    "message": "ቅንብሮች ተቀምጠዋል!"
   }
 }

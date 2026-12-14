@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Dzienny limit (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Wpisz treść notatki przed uruchomieniem asystenta AI."
+  },
+  "aiNotesError": {
+    "message": "Błąd przetwarzania tekstu przez lokalne AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Lokalne AI podsumowuje tekst..."
+  },
+  "aiNotesSuccess": {
+    "message": "Podsumowanie AI utworzone!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Podsumowanie AI:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokalny asystent AI (100% za darmo)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Wbudowane Chrome AI (Gemini Nano) nie jest włączone na tym urządzeniu."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopiuj tekst"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopiuj notatki"
+  },
+  "counterTooLarge": {
+    "message": "Tekst przekracza limit 1M znaków!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Zmień kanał"
+  },
+  "kickInputPlaceholder": {
+    "message": "Wpisz nazwę użytkownika Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Zatrzymaj synchronizację Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Synchronizuj"
+  },
+  "kickSyncWait": {
+    "message": "Czekaj..."
+  },
+  "limitOffChip": {
+    "message": "0 (Wył.)"
+  },
+  "radioPresetsLabel": {
+    "message": "Polecane stacje:"
+  },
+  "saveBtn": {
+    "message": "ZAPISZ"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta opis: Blisko limitu"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta opis: Optymalnie"
+  },
+  "seoTitleNearLimit": {
+    "message": "Tytuł SEO: Blisko limitu"
+  },
+  "seoTitleOptimal": {
+    "message": "Tytuł SEO: Optymalnie"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Usuń tę sesję"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Wpisz poprawną nazwę kanału"
+  },
+  "toastKickStopped": {
+    "message": "Synchronizacja z Kick zatrzymana."
+  },
+  "toastKickSynced": {
+    "message": "Zsynchronizowano ze streamem Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "Sesja usunięta z historii."
+  },
+  "toastSettingsSaved": {
+    "message": "Ustawienia zapisane!"
   }
 }

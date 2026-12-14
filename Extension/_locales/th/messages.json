@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "ขีดจำกัดรายวัน (นาที)"
+  },
+  "aiNotesEmpty": {
+    "message": "ป้อนข้อความบันทึกก่อนเริ่มผู้ช่วย AI"
+  },
+  "aiNotesError": {
+    "message": "เกิดข้อผิดพลาดในการประมวลผลข้อความด้วย AI ในเครื่อง"
+  },
+  "aiNotesProcessing": {
+    "message": "AI ในเครื่องกำลังสรุปข้อความ..."
+  },
+  "aiNotesSuccess": {
+    "message": "สร้างสรุป AI แล้ว!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "สรุป AI:"
+  },
+  "aiNotesTooltip": {
+    "message": "ผู้ช่วย AI ในเครื่อง (ฟรี 100%)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Chrome AI ในตัว (Gemini Nano) ไม่ได้เปิดใช้งานบนอุปกรณ์นี้"
+  },
+  "copyCounterTooltip": {
+    "message": "คัดลอกข้อความ"
+  },
+  "copyNotesTooltip": {
+    "message": "คัดลอกบันทึก"
+  },
+  "counterTooLarge": {
+    "message": "ข้อความเกินขีดจำกัด 1M อักขระ!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "เปลี่ยนช่อง"
+  },
+  "kickInputPlaceholder": {
+    "message": "ป้อนชื่อผู้ใช้ Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "หยุดการซิงค์ Kick"
+  },
+  "kickSyncBtn": {
+    "message": "ซิงค์"
+  },
+  "kickSyncWait": {
+    "message": "รอสักครู่..."
+  },
+  "limitOffChip": {
+    "message": "0 (ปิด)"
+  },
+  "radioPresetsLabel": {
+    "message": "สถานีแนะนำ:"
+  },
+  "saveBtn": {
+    "message": "บันทึก"
+  },
+  "seoMetaNearLimit": {
+    "message": "คำอธิบายเมตา: ใกล้ขีดจำกัด"
+  },
+  "seoMetaOptimal": {
+    "message": "คำอธิบายเมตา: เหมาะสม"
+  },
+  "seoTitleNearLimit": {
+    "message": "ชื่อ SEO: ใกล้ขีดจำกัด"
+  },
+  "seoTitleOptimal": {
+    "message": "ชื่อ SEO: เหมาะสม"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "ลบเซสชันนี้"
+  },
+  "toastKickInvalidChannel": {
+    "message": "ป้อนชื่อช่องที่ถูกต้อง"
+  },
+  "toastKickStopped": {
+    "message": "หยุดการซิงค์ Kick แล้ว"
+  },
+  "toastKickSynced": {
+    "message": "ซิงค์กับสตรีมสด Kick แล้ว!"
+  },
+  "toastSessionDeleted": {
+    "message": "ลบเซสชันออกจากประวัติแล้ว"
+  },
+  "toastSettingsSaved": {
+    "message": "บันทึกการตั้งค่าแล้ว!"
   }
 }

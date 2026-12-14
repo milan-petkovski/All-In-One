@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Денний ліміт (хв)"
+  },
+  "aiNotesEmpty": {
+    "message": "Введіть текст нотатки перед запуском ШІ-помічника."
+  },
+  "aiNotesError": {
+    "message": "Помилка під час обробки тексту локальним ШІ."
+  },
+  "aiNotesProcessing": {
+    "message": "Локальний ШІ підсумовує текст..."
+  },
+  "aiNotesSuccess": {
+    "message": "Резюме ШІ створено!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Резюме ШІ:"
+  },
+  "aiNotesTooltip": {
+    "message": "Локальний ШІ-помічник (100% безкоштовно)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Вбудований Chrome AI (Gemini Nano) не ввімкнено на цьому пристрої."
+  },
+  "copyCounterTooltip": {
+    "message": "Копіювати текст"
+  },
+  "copyNotesTooltip": {
+    "message": "Копіювати нотатки"
+  },
+  "counterTooLarge": {
+    "message": "Текст перевищує ліміт у 1M символів!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Змінити канал"
+  },
+  "kickInputPlaceholder": {
+    "message": "Введіть ім'я користувача Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Зупинити синхронізацію Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Синхр."
+  },
+  "kickSyncWait": {
+    "message": "Зачекайте..."
+  },
+  "limitOffChip": {
+    "message": "0 (Вимк.)"
+  },
+  "radioPresetsLabel": {
+    "message": "Рекомендовані станції:"
+  },
+  "saveBtn": {
+    "message": "ЗБЕРЕГТИ"
+  },
+  "seoMetaNearLimit": {
+    "message": "Мета-опис: Близько до ліміту"
+  },
+  "seoMetaOptimal": {
+    "message": "Мета-опис: Оптимально"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO-заголовок: Близько до ліміту"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO-заголовок: Оптимально"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Видалити цю сесію"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Введіть коректну назву каналу"
+  },
+  "toastKickStopped": {
+    "message": "Синхронізацію з Kick зупинено."
+  },
+  "toastKickSynced": {
+    "message": "Синхронізовано зі стрімом Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "Сесію видалено з історії."
+  },
+  "toastSettingsSaved": {
+    "message": "Налаштування збережено!"
   }
 }

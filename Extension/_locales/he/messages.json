@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "מגבלה יומית (דקות)"
+  },
+  "aiNotesEmpty": {
+    "message": "הזן טקסט בהערות לפני הפעלת עוזר ה-AI."
+  },
+  "aiNotesError": {
+    "message": "שגיאה בעיבוד הטקסט באמצעות AI מקומי."
+  },
+  "aiNotesProcessing": {
+    "message": "ה-AI המקומי מסכם את הטקסט..."
+  },
+  "aiNotesSuccess": {
+    "message": "סיכום ה-AI נוצר!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "סיכום AI:"
+  },
+  "aiNotesTooltip": {
+    "message": "עוזר AI מקומי (100% חינם)"
+  },
+  "aiNotesUnavailable": {
+    "message": "ה-AI המובנה של Chrome (Gemini Nano) אינו מופעל במכשיר זה."
+  },
+  "copyCounterTooltip": {
+    "message": "העתק טקסט"
+  },
+  "copyNotesTooltip": {
+    "message": "העתק הערות"
+  },
+  "counterTooLarge": {
+    "message": "הטקסט חורג ממגבלת 1M תווים!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "החלף ערוץ"
+  },
+  "kickInputPlaceholder": {
+    "message": "הזן שם משתמש ב-Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "עצור סנכרון Kick"
+  },
+  "kickSyncBtn": {
+    "message": "סנכרן"
+  },
+  "kickSyncWait": {
+    "message": "המתן..."
+  },
+  "limitOffChip": {
+    "message": "0 (כבוי)"
+  },
+  "radioPresetsLabel": {
+    "message": "תחנות מומלצות:"
+  },
+  "saveBtn": {
+    "message": "שמור"
+  },
+  "seoMetaNearLimit": {
+    "message": "תיאור מטא: קרוב למגבלה"
+  },
+  "seoMetaOptimal": {
+    "message": "תיאור מטא: אופטימלי"
+  },
+  "seoTitleNearLimit": {
+    "message": "כותרת SEO: קרוב למגבלה"
+  },
+  "seoTitleOptimal": {
+    "message": "כותרת SEO: אופטימלי"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "מחק הפעלה זו"
+  },
+  "toastKickInvalidChannel": {
+    "message": "הזן שם ערוץ תקין"
+  },
+  "toastKickStopped": {
+    "message": "סנכרון Kick הופסק."
+  },
+  "toastKickSynced": {
+    "message": "סונכרן עם השידור החי ב-Kick!"
+  },
+  "toastSessionDeleted": {
+    "message": "ההפעלה הוסרה מההיסטוריה."
+  },
+  "toastSettingsSaved": {
+    "message": "ההגדרות נשמרו!"
   }
 }

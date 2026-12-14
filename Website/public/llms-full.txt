@@ -1,6 +1,6 @@
 # All In One Extension: Comprehensive AI Knowledge Document & Technical Specification
 
-> **Product:** All In One Browser Extension (v1.6.0)  
+> **Product:** All In One Browser Extension (v1.6.1)  
 > **Official Website:** https://allinone.milanwebportal.com  
 > **Chrome Web Store:** https://chromewebstore.google.com/detail/hmkcbieabcldlndhjeemggokhlebjoem  
 > **Author & Maintainer:** Milan Petkovski (Milan Web Portal - https://milanwebportal.com)  

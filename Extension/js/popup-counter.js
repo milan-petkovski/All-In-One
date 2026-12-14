@@ -45,14 +45,21 @@ function updateSeoHint(chars) {
         seoHint.textContent = "";
         return;
     }
+    const renderBadge = (label, limit, isWarning = false) => {
+        const span = document.createElement("span");
+        span.className = isWarning ? "counter-seo-badge warning" : "counter-seo-badge";
+        span.textContent = `${label} (${chars}/${limit})`;
+        seoHint.textContent = "";
+        seoHint.appendChild(span);
+    };
     if (chars >= 50 && chars <= 60) {
-        seoHint.innerHTML = `<span class="counter-seo-badge">SEO Title: Optimalno (${chars}/60)</span>`;
+        renderBadge(getI18nMsg("seoTitleOptimal", "SEO Title: Optimalno"), 60, false);
     } else if (chars >= 140 && chars <= 160) {
-        seoHint.innerHTML = `<span class="counter-seo-badge">Meta Opis: Optimalno (${chars}/160)</span>`;
+        renderBadge(getI18nMsg("seoMetaOptimal", "Meta Opis: Optimalno"), 160, false);
     } else if (chars > 60 && chars <= 70) {
-        seoHint.innerHTML = `<span class="counter-seo-badge warning">SEO Title: Blizu limita (${chars}/60)</span>`;
+        renderBadge(getI18nMsg("seoTitleNearLimit", "SEO Title: Blizu limita"), 60, true);
     } else if (chars > 160 && chars <= 175) {
-        seoHint.innerHTML = `<span class="counter-seo-badge warning">Meta Opis: Blizu limita (${chars}/160)</span>`;
+        renderBadge(getI18nMsg("seoMetaNearLimit", "Meta Opis: Blizu limita"), 160, true);
     } else {
         seoHint.textContent = "";
     }

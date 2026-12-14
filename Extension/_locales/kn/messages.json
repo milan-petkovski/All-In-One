@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Daily limit (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "AI ಸಹಾಯಕವನ್ನು ಪ್ರಾರಂಭಿಸುವ ಮೊದಲು ಟಿಪ್ಪಣಿ ಪಠ್ಯವನ್ನು ನಮೂದಿಸಿ."
+  },
+  "aiNotesError": {
+    "message": "ಸ್ಥಳೀಯ AI ಮೂಲಕ ಪಠ್ಯ ಸಂಸ್ಕರಣೆಯಲ್ಲಿ ದೋಷ."
+  },
+  "aiNotesProcessing": {
+    "message": "ಸ್ಥಳೀಯ AI ಪಠ್ಯವನ್ನು ಸಾರಾಂಶಿಸುತ್ತಿದೆ..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI ಸಾರಾಂಶ ರಚಿಸಲಾಗಿದೆ!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI ಸಾರಾಂಶ:"
+  },
+  "aiNotesTooltip": {
+    "message": "ಸ್ಥಳೀಯ AI ಸಹಾಯಕ (100% ಉಚಿತ)"
+  },
+  "aiNotesUnavailable": {
+    "message": "ಈ ಸಾಧನದಲ್ಲಿ Chrome AI (Gemini Nano) ಸಕ್ರಿಯಗೊಂಡಿಲ್ಲ."
+  },
+  "copyCounterTooltip": {
+    "message": "ಪಠ್ಯವನ್ನು ನಕಲಿಸಿ"
+  },
+  "copyNotesTooltip": {
+    "message": "ಟಿಪ್ಪಣಿಗಳನ್ನು ನಕಲಿಸಿ"
+  },
+  "counterTooLarge": {
+    "message": "ಪಠ್ಯವು 1M ಅಕ್ಷರಗಳ ಮಿತಿಯನ್ನು ಮೀರಿದೆ!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "ಚಾನೆಲ್ ಬದಲಿಸಿ"
+  },
+  "kickInputPlaceholder": {
+    "message": "Kick ಬಳಕೆದಾರಹೆಸರು ನಮೂದಿಸಿ"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Kick ಸಿಂಕ್ ನಿಲ್ಲಿಸಿ"
+  },
+  "kickSyncBtn": {
+    "message": "ಸಿಂಕ್"
+  },
+  "kickSyncWait": {
+    "message": "ನಿರೀಕ್ಷಿಸಿ..."
+  },
+  "limitOffChip": {
+    "message": "0 (ಆಫ್)"
+  },
+  "radioPresetsLabel": {
+    "message": "ಶಿಫಾರಸು ಮಾಡಿದ ಕೇಂದ್ರಗಳು:"
+  },
+  "saveBtn": {
+    "message": "ಉಳಿಸಿ"
+  },
+  "seoMetaNearLimit": {
+    "message": "ಮೆಟಾ ವಿವರಣೆ: ಮಿತಿಗೆ ಹತ್ತಿರ"
+  },
+  "seoMetaOptimal": {
+    "message": "ಮೆಟಾ ವಿವರಣೆ: ಉತ್ತಮ"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO ಶೀರ್ಷಿಕೆ: ಮಿತಿಗೆ ಹತ್ತಿರ"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO ಶೀರ್ಷಿಕೆ: ಉತ್ತಮ"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "ಈ ಸೆಷನ್ ಅಳಿಸಿ"
+  },
+  "toastKickInvalidChannel": {
+    "message": "ಮಾನ್ಯ ಚಾನೆಲ್ ಹೆಸರು ನಮೂದಿಸಿ"
+  },
+  "toastKickStopped": {
+    "message": "Kick ಸಿಂಕ್ ನಿಲ್ಲಿಸಲಾಗಿದೆ."
+  },
+  "toastKickSynced": {
+    "message": "Kick ಲೈವ್ ಸ್ಟ್ರೀಮ್‌ನೊಂದಿಗೆ ಸಿಂಕ್ ಆಗಿದೆ!"
+  },
+  "toastSessionDeleted": {
+    "message": "ಸೆಷನ್ ಇತಿಹಾಸದಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ."
+  },
+  "toastSettingsSaved": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ!"
   }
 }

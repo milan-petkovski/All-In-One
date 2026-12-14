@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Ημερήσιο όριο (λεπτά)"
+  },
+  "aiNotesEmpty": {
+    "message": "Εισαγάγετε κείμενο στις σημειώσεις πριν ξεκινήσετε τον βοηθό AI."
+  },
+  "aiNotesError": {
+    "message": "Σφάλμα κατά την επεξεργασία κειμένου με τοπικό AI."
+  },
+  "aiNotesProcessing": {
+    "message": "Το τοπικό AI συνοψίζει το κείμενο..."
+  },
+  "aiNotesSuccess": {
+    "message": "Η σύνοψη AI δημιουργήθηκε!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "Σύνοψη AI:"
+  },
+  "aiNotesTooltip": {
+    "message": "Τοπικός βοηθός AI (100% δωρεάν)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Το ενσωματωμένο Chrome AI (Gemini Nano) δεν είναι ενεργοποιημένο σε αυτήν τη συσκευή."
+  },
+  "copyCounterTooltip": {
+    "message": "Αντιγραφή κειμένου"
+  },
+  "copyNotesTooltip": {
+    "message": "Αντιγραφή σημειώσεων"
+  },
+  "counterTooLarge": {
+    "message": "Το κείμενο υπερβαίνει το όριο του 1M χαρακτήρων!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Αλλαγή καναλιού"
+  },
+  "kickInputPlaceholder": {
+    "message": "Εισαγάγετε όνομα χρήστη Kick"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Διακοπή συγχρονισμού Kick"
+  },
+  "kickSyncBtn": {
+    "message": "Συγχρονισμός"
+  },
+  "kickSyncWait": {
+    "message": "Περιμένετε..."
+  },
+  "limitOffChip": {
+    "message": "0 (Ανενεργό)"
+  },
+  "radioPresetsLabel": {
+    "message": "Προτεινόμενοι σταθμοί:"
+  },
+  "saveBtn": {
+    "message": "ΑΠΟΘΗΚΕΥΣΗ"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta Περιγραφή: Κοντά στο όριο"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta Περιγραφή: Βέλτιστο"
+  },
+  "seoTitleNearLimit": {
+    "message": "Τίτλος SEO: Κοντά στο όριο"
+  },
+  "seoTitleOptimal": {
+    "message": "Τίτλος SEO: Βέλτιστο"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Διαγραφή αυτής της συνεδρίας"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Εισαγάγετε έγκυρο όνομα καναλιού"
+  },
+  "toastKickStopped": {
+    "message": "Ο συγχρονισμός Kick διακόπηκε."
+  },
+  "toastKickSynced": {
+    "message": "Συγχρονίστηκε με το Kick live!"
+  },
+  "toastSessionDeleted": {
+    "message": "Η συνεδρία αφαιρέθηκε από το ιστορικό."
+  },
+  "toastSettingsSaved": {
+    "message": "Οι ρυθμίσεις αποθηκεύτηκαν!"
   }
 }

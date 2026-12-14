@@ -652,5 +652,89 @@
   },
   "trackerSetLimit": {
     "message": "Dnevna omejitev (min)"
+  },
+  "aiNotesEmpty": {
+    "message": "Pred zagonom AI pomočnika vnesite besedilo beležke."
+  },
+  "aiNotesError": {
+    "message": "Napaka pri lokalni AI obdelavi besedila."
+  },
+  "aiNotesProcessing": {
+    "message": "Lokalni AI povzema besedilo..."
+  },
+  "aiNotesSuccess": {
+    "message": "AI povzetek ustvarjen!"
+  },
+  "aiNotesSummaryTitle": {
+    "message": "AI Povzetek:"
+  },
+  "aiNotesTooltip": {
+    "message": "Lokalni AI pomočnik (100% brezplačno)"
+  },
+  "aiNotesUnavailable": {
+    "message": "Vgrajeni Chrome AI (Gemini Nano) ni omogočen na tej napravi."
+  },
+  "copyCounterTooltip": {
+    "message": "Kopiraj besedilo"
+  },
+  "copyNotesTooltip": {
+    "message": "Kopiraj beležke"
+  },
+  "counterTooLarge": {
+    "message": "Besedilo presega omejitev 1M znakov!"
+  },
+  "kickChangeChannelTooltip": {
+    "message": "Zamenjaj kanal"
+  },
+  "kickInputPlaceholder": {
+    "message": "Vnesite Kick uporabniško ime"
+  },
+  "kickResetSyncTooltip": {
+    "message": "Ustavi Kick sinhronizacijo"
+  },
+  "kickSyncBtn": {
+    "message": "Sinhroniziraj"
+  },
+  "kickSyncWait": {
+    "message": "Počakajte..."
+  },
+  "limitOffChip": {
+    "message": "0 (Izklopljeno)"
+  },
+  "radioPresetsLabel": {
+    "message": "Priporočene postaje:"
+  },
+  "saveBtn": {
+    "message": "SHRANI"
+  },
+  "seoMetaNearLimit": {
+    "message": "Meta opis: Blizu meje"
+  },
+  "seoMetaOptimal": {
+    "message": "Meta opis: Optimalno"
+  },
+  "seoTitleNearLimit": {
+    "message": "SEO naslov: Blizu meje"
+  },
+  "seoTitleOptimal": {
+    "message": "SEO naslov: Optimalno"
+  },
+  "swDeleteSessionTooltip": {
+    "message": "Izbriši to sejo"
+  },
+  "toastKickInvalidChannel": {
+    "message": "Vnesite veljavno ime kanala"
+  },
+  "toastKickStopped": {
+    "message": "Sinhronizacija s Kickom ustavljena."
+  },
+  "toastKickSynced": {
+    "message": "Sinhronizirano s Kick prenosom v živo!"
+  },
+  "toastSessionDeleted": {
+    "message": "Seja odstranjena iz zgodovine."
+  },
+  "toastSettingsSaved": {
+    "message": "Nastavitve shranjene!"
   }
 }

@@ -92,6 +92,16 @@ Crafted by **Milan Petkovski** &bull; [Milan Web Portal](https://milanwebportal.
 <p align="center">Made with care by <b>Milan Web Portal</b></p>
 
 
+## Changes in 1.6.1 (14.12.2026)
+
+- Dark Mode & Page Performance: removed the unconditional FOUC dark overlay on `document_start` so websites never flash black when Dark Mode is disabled, while preserving instant dark-theme loading and native dark-site re-checks.
+- Tech Scanner: switched execution to `MAIN` world so global framework and library checks (`React`, `Vue`, `Next.js`, `GSAP`, `Three.js`, `Shopify`, `Stripe`, `gtag`, etc.) detect accurately, and eliminated the generic `[data-theme]` false positive for DaisyUI.
+- Keyboard Shortcuts: fixed `dark_mode_toggle` and `enable_copy_toggle` shortcut handlers in `background.js` to toggle the matching `nightToggle` and per-domain storage keys.
+- Webtime Tracker: added strict daily key parsing (`tracker_YYYY_M_D`), preventing settings keys from being treated as tracked days, and scoped daily limit warnings strictly to the daily view.
+- Offscreen Audio & Permissions: fixed SFX `AudioContext` node re-creation after context close and streamlined `browsingData` permission request to preserve user gestures.
+- Smart Notes AI: upgraded to the modern Chrome 138+ global `LanguageModel` API with legacy fallback and dynamic language summaries.
+- Complete 55-Language Localization: added 28 missing and newly wired translation keys across all 55 locales (UTF-8 without BOM), verified with automated regression tests (`116/116` passing).
+
 ## Changes in 1.6.0 (05.11.2026)
 
 - Character Counter: added comprehensive SEO hint validation, estimated reading time, and clean floating saved status.
