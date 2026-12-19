@@ -47,14 +47,64 @@ window.getI18nMsg = getI18nMsg;
 
 export let tab = null;
 export let host = null;
-export let currentLang = 'sr';
+export let currentLang = 'en';
 export const elements = {};
+
+const SUPPORTED_LOCALES = [
+    'am', 'ar', 'bg', 'bn', 'ca', 'cs', 'da', 'de', 'el',
+    'en', 'en_AU', 'en_GB', 'en_US', 'es', 'es_419', 'et', 'fa', 'fi', 'fil',
+    'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'kn', 'ko',
+    'lt', 'lv', 'ml', 'mr', 'ms', 'nl', 'no', 'pl', 'pt_BR', 'pt_PT',
+    'ro', 'ru', 'sk', 'sl', 'sr', 'sv', 'sw', 'ta', 'te', 'th', 'tr',
+    'uk', 'vi', 'zh_CN', 'zh_TW'
+];
+const SUPPORTED_LOCALE_MAP = new Map(SUPPORTED_LOCALES.map((code) => [code.toLowerCase(), code]));
+const LOCALE_BASE_ALIASES = {
+    iw: 'he',
+    tl: 'fil',
+    nb: 'no',
+    nn: 'no',
+    bs: 'sr',
+    me: 'sr',
+    zh: 'zh_CN',
+    pt: 'pt_PT'
+};
+
+export function resolveDefaultLang(rawLang) {
+    const candidate = rawLang !== undefined
+        ? rawLang
+        : (typeof chrome !== 'undefined' && chrome.i18n && typeof chrome.i18n.getUILanguage === 'function' ? chrome.i18n.getUILanguage() : '')
+            || (typeof navigator !== 'undefined' && navigator.language ? navigator.language : '');
+    if (!candidate || typeof candidate !== 'string') return 'en';
+
+    const normalized = candidate.trim().replace(/-/g, '_');
+    if (!normalized) return 'en';
+
+    const lower = normalized.toLowerCase();
+    if (SUPPORTED_LOCALE_MAP.has(lower)) {
+        return SUPPORTED_LOCALE_MAP.get(lower);
+    }
+    if (lower.startsWith('zh_hant') || lower === 'zh_hk' || lower === 'zh_mo') return 'zh_TW';
+    if (lower.startsWith('zh_hans') || lower === 'zh_sg') return 'zh_CN';
+
+    const base = lower.split('_')[0];
+    if (LOCALE_BASE_ALIASES[base]) {
+        return LOCALE_BASE_ALIASES[base];
+    }
+    if (SUPPORTED_LOCALE_MAP.has(base)) {
+        return SUPPORTED_LOCALE_MAP.get(base);
+    }
+    return 'en';
+}
 
 export async function initCore() {
     host = null;
     tab = null;
     const appLangData = await chrome.storage.local.get(['appLang']);
-    currentLang = appLangData.appLang || 'sr';
+    currentLang = appLangData.appLang || resolveDefaultLang();
+    if (document.documentElement) {
+        document.documentElement.setAttribute("lang", currentLang.replace(/_/g, '-'));
+    }
 
     const rtlLangs = new Set(["ar", "he", "fa"]);
     if (rtlLangs.has(currentLang)) {
@@ -63,12 +113,20 @@ export async function initCore() {
         document.documentElement.setAttribute("dir", "ltr");
     }
 
-    // Fetch translations
+    // Fetch translations (with English fallback so UI never stays untranslated)
     try {
         const res = await fetch(chrome.runtime.getURL(`_locales/${currentLang}/messages.json`));
+        if (!res || (typeof res.ok === 'boolean' && !res.ok)) throw new Error('locale_fetch_failed');
         window.i18nDict = await res.json();
     } catch {
-        // Silent fail in production
+        try {
+            const fallbackRes = await fetch(chrome.runtime.getURL('_locales/en/messages.json'));
+            if (fallbackRes && (typeof fallbackRes.ok !== 'boolean' || fallbackRes.ok)) {
+                window.i18nDict = await fallbackRes.json();
+            }
+        } catch {
+            // Silent fail in production
+        }
     }
 
     // Apply translations

@@ -4,12 +4,22 @@
 (() => {
   if (window.__aioTools) return;
 
+  function resolveDefaultLang() {
+    const raw = (typeof chrome !== 'undefined' && chrome.i18n && typeof chrome.i18n.getUILanguage === 'function' ? chrome.i18n.getUILanguage() : '')
+      || (typeof navigator !== 'undefined' && navigator.language ? navigator.language : '');
+    const normalized = String(raw || '').trim().replace(/-/g, '_');
+    const base = normalized.split('_')[0].toLowerCase();
+    if (!base) return 'en';
+    const aliases = { iw: 'he', tl: 'fil', nb: 'no', nn: 'no', bs: 'sr', me: 'sr', zh: 'zh_CN', pt: 'pt_PT' };
+    return aliases[base] || normalized || 'en';
+  }
+
   let contentI18nDict = null;
   let contentI18nWarned = false;
   async function loadTranslations() {
     try {
       const data = await chrome.storage.local.get(['appLang']);
-      const lang = data.appLang || 'sr';
+      const lang = data.appLang || resolveDefaultLang();
       const response = await new Promise((resolve) => {
         try {
           chrome.runtime.sendMessage({ action: "get_locale_messages", lang }, (res) => {

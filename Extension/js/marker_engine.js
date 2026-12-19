@@ -51,8 +51,18 @@ async function pokreniMarker() {
         window.markerInjected = true;
         window.markerCurrentColor = "#00ff88";
 
+        const resolveDefaultLang = () => {
+            const raw = (typeof chrome !== 'undefined' && chrome.i18n && typeof chrome.i18n.getUILanguage === 'function' ? chrome.i18n.getUILanguage() : '')
+                || (typeof navigator !== 'undefined' && navigator.language ? navigator.language : '');
+            const normalized = String(raw || '').trim().replace(/-/g, '_');
+            const base = normalized.split('_')[0].toLowerCase();
+            if (!base) return 'en';
+            const aliases = { iw: 'he', tl: 'fil', nb: 'no', nn: 'no', bs: 'sr', me: 'sr', zh: 'zh_CN', pt: 'pt_PT' };
+            return aliases[base] || normalized || 'en';
+        };
+
         const langData = await chrome.storage.local.get(['appLang']);
-        const currentLang = langData.appLang || 'sr';
+        const currentLang = langData.appLang || resolveDefaultLang();
         let markerDict = {};
 
         try {

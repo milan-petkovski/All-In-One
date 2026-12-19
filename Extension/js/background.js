@@ -176,19 +176,69 @@ chrome.storage.onChanged.addListener((changes) => {
  * @param {unknown} lang
  * @returns {boolean}
  */
+const SUPPORTED_LOCALES = [
+    'am', 'ar', 'bg', 'bn', 'ca', 'cs', 'da', 'de', 'el',
+    'en', 'en_AU', 'en_GB', 'en_US', 'es', 'es_419', 'et', 'fa', 'fi', 'fil',
+    'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'kn', 'ko',
+    'lt', 'lv', 'ml', 'mr', 'ms', 'nl', 'no', 'pl', 'pt_BR', 'pt_PT',
+    'ro', 'ru', 'sk', 'sl', 'sr', 'sv', 'sw', 'ta', 'te', 'th', 'tr',
+    'uk', 'vi', 'zh_CN', 'zh_TW'
+];
+const SUPPORTED_LOCALE_MAP = new Map(SUPPORTED_LOCALES.map((code) => [code.toLowerCase(), code]));
+const LOCALE_BASE_ALIASES = {
+    iw: 'he',
+    tl: 'fil',
+    nb: 'no',
+    nn: 'no',
+    bs: 'sr',
+    me: 'sr',
+    zh: 'zh_CN',
+    pt: 'pt_PT'
+};
+
+function resolveDefaultLang(rawLang) {
+    const candidate = rawLang !== undefined
+        ? rawLang
+        : (typeof chrome !== 'undefined' && chrome.i18n && typeof chrome.i18n.getUILanguage === 'function' ? chrome.i18n.getUILanguage() : '')
+            || (typeof navigator !== 'undefined' && navigator.language ? navigator.language : '');
+    if (!candidate || typeof candidate !== 'string') return 'en';
+
+    const normalized = candidate.trim().replace(/-/g, '_');
+    if (!normalized) return 'en';
+
+    const lower = normalized.toLowerCase();
+    if (SUPPORTED_LOCALE_MAP.has(lower)) {
+        return SUPPORTED_LOCALE_MAP.get(lower);
+    }
+    if (lower.startsWith('zh_hant') || lower === 'zh_hk' || lower === 'zh_mo') return 'zh_TW';
+    if (lower.startsWith('zh_hans') || lower === 'zh_sg') return 'zh_CN';
+
+    const base = lower.split('_')[0];
+    if (LOCALE_BASE_ALIASES[base]) {
+        return LOCALE_BASE_ALIASES[base];
+    }
+    if (SUPPORTED_LOCALE_MAP.has(base)) {
+        return SUPPORTED_LOCALE_MAP.get(base);
+    }
+    return 'en';
+}
+
 function isValidLocaleCode(lang) {
     return typeof lang === "string" && /^[A-Za-z]{2,3}(_[A-Za-z0-9]{2,4})?$/.test(lang);
 }
 
 async function loadBgTranslations(lang) {
     try {
-        if (!isValidLocaleCode(lang)) return;
-        const res = await fetch(chrome.runtime.getURL(`_locales/${lang}/messages.json`));
+        const targetLang = isValidLocaleCode(lang) ? lang : resolveDefaultLang();
+        let res = await fetch(chrome.runtime.getURL(`_locales/${targetLang}/messages.json`));
+        if (!res || (typeof res.ok === 'boolean' && !res.ok)) {
+            res = await fetch(chrome.runtime.getURL('_locales/en/messages.json'));
+        }
         bgI18nDict = await res.json();
     } catch {}
 }
 chrome.storage.local.get(['appLang'], (data) => {
-    loadBgTranslations(data.appLang || 'sr');
+    loadBgTranslations((data && data.appLang) || resolveDefaultLang());
 });
 
 function getI18nMsg(key, defaultText) {
@@ -528,8 +578,11 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
     if (action === "get_locale_messages") {
         (async () => {
             try {
-                const lang = isValidLocaleCode(request.lang) ? request.lang : "sr";
-                const res = await fetch(chrome.runtime.getURL(`_locales/${lang}/messages.json`));
+                const lang = resolveDefaultLang(isValidLocaleCode(request.lang) ? request.lang : undefined);
+                let res = await fetch(chrome.runtime.getURL(`_locales/${lang}/messages.json`));
+                if (!res.ok) {
+                    res = await fetch(chrome.runtime.getURL('_locales/en/messages.json'));
+                }
                 if (!res.ok) throw new Error("fetch_failed");
                 const json = await res.json();
                 sendResponse({ ok: true, messages: json });
@@ -1102,6 +1155,11 @@ chrome.runtime.onInstalled.addListener((details) => {
     ensureKeepAliveAlarm();
 
     if (details.reason === "install") {
+        chrome.storage.local.get(['appLang'], (data) => {
+            if (!data || !data.appLang) {
+                chrome.storage.local.set({ appLang: resolveDefaultLang() });
+            }
+        });
         chrome.tabs.create({ url: "https://allinone.milanwebportal.com/hvala" });
     } else if (details.reason === "update") {
         chrome.tabs.create({ url: "https://allinone.milanwebportal.com/azurirano" });

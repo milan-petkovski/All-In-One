@@ -1,7 +1,21 @@
 [
     {
-        "verzija": "1.6.1",
+        "verzija": "1.6.2",
         "aktivno": true,
+        "sr": {
+            "datum": "19. Decembar 2026.",
+            "naslov": "Pametna Detekcija Jezika i Engleski Podrazumevano",
+            "opis": "Verzija 1.6.2 automatski usklađuje jezik ekstenzije sa jezikom pregledača (uz engleski kao podrazumevani jezik umesto srpskog za međunarodne korisnike), dodaje automatski engleski fallback za prevode i poboljšava pristupačnost izbora jezika u podešavanjima."
+        },
+        "en": {
+            "datum": "December 19, 2026",
+            "naslov": "Smart Language Detection & English Default",
+            "opis": "Version 1.6.2 automatically matches the extension interface to your browser language across all 55 supported locales with English as the global default fallback, adds safe English fallback handling for translations, and improves accessibility on the language selector in Settings."
+        }
+    },
+    {
+        "verzija": "1.6.1",
+        "aktivno": false,
         "sr": {
             "datum": "14. Decembar 2026.",
             "naslov": "Stabilnost, Preciznost i Potpuna Lokalizacija",

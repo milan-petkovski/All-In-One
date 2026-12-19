@@ -126,3 +126,18 @@ test("showToast enforces max 3 active toasts and evicts oldest", async () => {
   }
 });
 
+test("resolveDefaultLang matches supported locales and falls back to English", () => {
+  assert.equal(core.resolveDefaultLang("en-US"), "en_US");
+  assert.equal(core.resolveDefaultLang("en-GB"), "en_GB");
+  assert.equal(core.resolveDefaultLang("en-CA"), "en");
+  assert.equal(core.resolveDefaultLang("de-AT"), "de");
+  assert.equal(core.resolveDefaultLang("pt-BR"), "pt_BR");
+  assert.equal(core.resolveDefaultLang("zh-Hans-CN"), "zh_CN");
+  assert.equal(core.resolveDefaultLang("zh-Hant-TW"), "zh_TW");
+  assert.equal(core.resolveDefaultLang("sr-RS"), "sr");
+  assert.equal(core.resolveDefaultLang("bs-BA"), "sr");
+  assert.equal(core.resolveDefaultLang("hr-HR"), "hr");
+  assert.equal(core.resolveDefaultLang("xx-ZZ"), "en");
+  assert.equal(core.resolveDefaultLang(""), "en");
+});
+
