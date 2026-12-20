@@ -92,6 +92,12 @@ Crafted by **Milan Petkovski** &bull; [Milan Web Portal](https://milanwebportal.
 <p align="center">Made with care by <b>Milan Web Portal</b></p>
 
 
+## Changes in 1.6.2 (19.12.2026)
+
+- Smart Language Auto-Detection: replaced hardcoded Serbian initial defaults across `popup-core.js`, `background.js`, `content-tools.js`, and `marker_engine.js` with `resolveDefaultLang()`, automatically matching the browser UI language across all 55 bundled locales.
+- Global English Fallback: set English (`en`) as the default fallback for unsupported locales and translation fetch failures while preserving manual Settings overrides.
+- HTML & Accessibility: aligned `popup.html` root `<html lang="en">` with `manifest.json` (`default_locale: "en"`), added `title` and `aria-label` to `#langSelect`, and expanded unit tests (`117/117` Extension + `15/15` Website passing).
+
 ## Changes in 1.6.1 (14.12.2026)
 
 - Dark Mode & Page Performance: removed the unconditional FOUC dark overlay on `document_start` so websites never flash black when Dark Mode is disabled, while preserving instant dark-theme loading and native dark-site re-checks.

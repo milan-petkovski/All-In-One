@@ -21,7 +21,7 @@ export function initSettings() {
         chrome.storage.local.get(null, (allData) => {
             const dataToExport = {
                 app: "All In One",
-                version: (typeof chrome !== "undefined" && chrome.runtime?.getManifest?.()?.version) || "1.6.1",
+                version: (typeof chrome !== "undefined" && chrome.runtime?.getManifest?.()?.version) || "1.6.2",
                 exported_at: new Date().toISOString(),
                 data: allData || {}
             };

@@ -1,4 +1,4 @@
-# All In One Extension: 15 Free Productivity Tools in One Browser Addon (v1.6.1)
+# All In One Extension: 15 Free Productivity Tools in One Browser Addon (v1.6.2)
 
 > All In One (https://allinone.milanwebportal.com) is a free, high-performance Chromium browser extension that combines 15 essential productivity, developer, and creator tools into a single lightweight popup. It includes an eyedropper Color Picker, Page Ruler, Font Finder, Smart Dark Mode, 1000% Volume Booster, Webtime Tracker, Smart Notes with inline math, Live Stream Stopwatch with Kick integration, Page Marker, and Return YouTube Dislike. 100% free, zero ads, local data storage, and no registration required.
 
@@ -20,7 +20,7 @@ Created by Milan Petkovski (Milan Web Portal, https://milanwebportal.com), All I
 - [Official Website & Overview](https://allinone.milanwebportal.com/): Product overview, feature demo, and direct download links.
 - [Chrome Web Store Listing](https://chromewebstore.google.com/detail/hmkcbieabcldlndhjeemggokhlebjoem): Official store page for 1-click installation.
 - [Privacy Policy](https://allinone.milanwebportal.com/privacy): Strict local-first privacy statement and permissions documentation.
-- [Changelog & Updates](https://allinone.milanwebportal.com/azurirano): Release notes for version 1.6.1 and previous updates.
+- [Changelog & Updates](https://allinone.milanwebportal.com/azurirano): Release notes for version 1.6.2 and previous updates.
 - [Comprehensive AI Context (Full Docs)](https://allinone.milanwebportal.com/llms-full.txt): Complete architectural specification, tool index, keyboard shortcuts, and FAQs for AI agents.
 - [Creator Agency Portfolio](https://milanwebportal.com): Milan Petkovski's software engineering agency.
 
